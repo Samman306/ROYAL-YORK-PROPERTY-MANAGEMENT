@@ -131,7 +131,7 @@ export default function CommunityInitiativesPage() {
               <Link href="/contact" className="btn btn-primary">
                 Contact Us
               </Link>
-              <Link href="/about" className="btn btn-secondary">
+              <Link href="/about" className="btn btn-secondary-white">
                 Learn About Our Mission
               </Link>
             </div>

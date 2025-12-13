@@ -109,7 +109,7 @@ export default function ResearchAndReportsPage() {
               <Link href="/contact" className="btn btn-primary">
                 Contact Us
               </Link>
-              <Link href="/faqs" className="btn btn-secondary">
+              <Link href="/faqs" className="btn btn-secondary-white">
                 View FAQs
               </Link>
             </div>

@@ -305,7 +305,7 @@ export default function BankAccreditationArticle() {
               <Link href="/royal-york-property-management" className="btn btn-primary">
                 Company Overview
               </Link>
-              <Link href="/contact" className="btn btn-secondary">
+              <Link href="/contact" className="btn btn-secondary-white">
                 Contact Us
               </Link>
             </div>

@@ -200,7 +200,7 @@ export default function MediaAndPressPage() {
               <Link href="/contact" className="btn btn-primary">
                 Contact Us
               </Link>
-              <Link href="/faqs" className="btn btn-secondary">
+              <Link href="/faqs" className="btn btn-secondary-white">
                 View FAQs
               </Link>
             </div>

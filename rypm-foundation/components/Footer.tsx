@@ -11,10 +11,15 @@ export default function Footer() {
           {/* Brand Column */}
           <div className={styles.brandColumn}>
             <Link href="/" className={styles.logo}>
-              <span className={styles.logoIcon}>RY</span>
+              <div className={styles.logoIcon}>
+                <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="40" height="40" rx="8" fill="#044d8c"/>
+                  <path d="M10 12h8v4h-8v-4zm0 6h8v10h-3v-7h-2v7h-3v-10zm12-6h8v16h-3v-13h-2v13h-3v-16z" fill="white"/>
+                </svg>
+              </div>
               <span className={styles.logoText}>
                 <span className={styles.logoName}>Royal York</span>
-                <span className={styles.logoFoundation}>Foundation</span>
+                <span className={styles.logoFoundation}>Property Management Foundation</span>
               </span>
             </Link>
             <p className={styles.brandDescription}>

@@ -226,7 +226,7 @@ export default function AboutPage() {
               <Link href="/contact" className="btn btn-primary">
                 Contact Us
               </Link>
-              <Link href="/scholarships-and-education" className="btn btn-secondary">
+              <Link href="/scholarships-and-education" className="btn btn-secondary-white">
                 Apply for Scholarships
               </Link>
             </div>

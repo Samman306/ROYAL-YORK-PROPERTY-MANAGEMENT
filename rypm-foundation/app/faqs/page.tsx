@@ -269,7 +269,7 @@ export default function FAQsPage() {
                 href="https://royalyorkpropertymanagement.ca"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn btn-secondary"
+                className="btn btn-secondary-white"
               >
                 Visit RYPM Website
               </a>

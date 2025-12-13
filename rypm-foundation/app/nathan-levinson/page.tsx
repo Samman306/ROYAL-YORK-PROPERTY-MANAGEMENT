@@ -301,7 +301,7 @@ export default function NathanLevinsonPage() {
               <p>
                 Find answers to frequently asked questions about Nathan Levinson, Royal York Property Management, and the Foundation.
               </p>
-              <Link href="/faqs" className="btn btn-secondary">
+              <Link href="/faqs" className="btn btn-secondary-white">
                 View FAQs
               </Link>
             </div>

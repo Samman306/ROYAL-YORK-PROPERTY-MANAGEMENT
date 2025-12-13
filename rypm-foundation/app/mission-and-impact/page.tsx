@@ -125,7 +125,7 @@ export default function MissionAndImpactPage() {
               <Link href="/scholarships-and-education" className="btn btn-primary">
                 Explore Scholarships
               </Link>
-              <Link href="/contact" className="btn btn-secondary">
+              <Link href="/contact" className="btn btn-secondary-white">
                 Contact Us
               </Link>
             </div>

@@ -382,7 +382,7 @@ export default function RoyalYorkPropertyManagementPage() {
                 <Link href="/about" className="btn btn-primary">
                   About the Foundation
                 </Link>
-                <Link href="/scholarships-and-education" className="btn btn-secondary">
+                <Link href="/scholarships-and-education" className="btn btn-secondary-white">
                   Scholarships & Education
                 </Link>
                 <Link href="/faqs" className="btn btn-outline-gold">
@@ -441,7 +441,7 @@ export default function RoyalYorkPropertyManagementPage() {
               <Link href="/faqs" className="btn btn-primary">
                 FAQs & Public Information
               </Link>
-              <Link href="/contact" className="btn btn-secondary">
+              <Link href="/contact" className="btn btn-secondary-white">
                 Contact the Foundation
               </Link>
             </div>

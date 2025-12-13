@@ -135,7 +135,7 @@ export default function ScholarshipsPage() {
               <Link href="/contact" className="btn btn-primary">
                 Contact the Foundation
               </Link>
-              <Link href="/careers-training-and-mentorship" className="btn btn-secondary">
+              <Link href="/careers-training-and-mentorship" className="btn btn-secondary-white">
                 Explore Career Programs
               </Link>
             </div>

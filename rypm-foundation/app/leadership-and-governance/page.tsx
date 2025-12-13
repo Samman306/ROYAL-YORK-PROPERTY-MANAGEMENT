@@ -174,7 +174,7 @@ export default function LeadershipPage() {
               <Link href="/about" className="btn btn-primary">
                 About the Foundation
               </Link>
-              <Link href="/contact" className="btn btn-secondary">
+              <Link href="/contact" className="btn btn-secondary-white">
                 Contact Us
               </Link>
             </div>

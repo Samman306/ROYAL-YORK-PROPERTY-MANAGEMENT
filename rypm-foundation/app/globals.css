@@ -163,6 +163,18 @@ a:hover {
   color: var(--white);
 }
 
+/* White outline button for dark backgrounds */
+.btn-secondary-white {
+  background-color: transparent;
+  color: var(--white);
+  border: 2px solid var(--white);
+}
+
+.btn-secondary-white:hover {
+  background-color: var(--white);
+  color: var(--primary-blue);
+}
+
 .btn-outline {
   background-color: transparent;
   color: var(--gray-700);
