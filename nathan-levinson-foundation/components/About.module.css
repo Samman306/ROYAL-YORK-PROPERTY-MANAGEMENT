@@ -35,33 +35,14 @@
   z-index: 1;
 }
 
-.imagePlaceholder {
+.founderImage {
   position: relative;
   z-index: 2;
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
   aspect-ratio: 4/5;
-  background: linear-gradient(135deg, #1a2a3a 0%, #0f1923 100%);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 16px;
-}
-
-.initials {
-  font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: 5rem;
-  font-weight: 600;
-  color: #c9a227;
-  letter-spacing: -0.02em;
-}
-
-.imageCaption {
-  font-family: 'Source Sans 3', sans-serif;
-  font-size: 0.85rem;
-  font-weight: 500;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.6);
 }
 
 .content {

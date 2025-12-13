@@ -8,10 +8,11 @@ export default function About() {
           <div className={styles.imageWrapper}>
             <div className={styles.imageContainer}>
               <div className={styles.goldBorder}></div>
-              <div className={styles.imagePlaceholder}>
-                <span className={styles.initials}>NL</span>
-                <span className={styles.imageCaption}>Nathan Levinson</span>
-              </div>
+              <img
+                src="/images/nathan-levinson-founder.jpg"
+                alt="Nathan Levinson, Founder of Royal York Property Management and the Nathan Levinson Foundation, in his Toronto office"
+                className={styles.founderImage}
+              />
             </div>
           </div>
 
