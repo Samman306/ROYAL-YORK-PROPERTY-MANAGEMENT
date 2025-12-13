@@ -8,14 +8,14 @@ export const metadata: Metadata = {
   authors: [{ name: 'Royal York Property Management Foundation' }],
   creator: 'Royal York Property Management Foundation',
   publisher: 'Royal York Property Management Foundation',
-  metadataBase: new URL('https://royalyorkfoundation.org'),
+  metadataBase: new URL('https://rypmfoundation.ca'),
   alternates: {
     canonical: '/',
   },
   openGraph: {
     type: 'website',
     locale: 'en_CA',
-    url: 'https://royalyorkfoundation.org',
+    url: 'https://rypmfoundation.ca',
     title: 'Royal York Property Management Foundation | Careers, Scholarships & Community Impact',
     description: 'The Royal York Property Management Foundation supports career development, scholarships, education, and community initiatives. Supported by Ontario\'s largest residential property management company.',
     siteName: 'Royal York Property Management Foundation',
@@ -58,16 +58,16 @@ export const metadata: Metadata = {
 const foundationSchema = {
   '@context': 'https://schema.org',
   '@type': 'NGO',
-  '@id': 'https://royalyorkfoundation.org/#organization',
+  '@id': 'https://rypmfoundation.ca/#organization',
   name: 'Royal York Property Management Foundation',
   alternateName: 'RYPM Foundation',
   description: 'The Royal York Property Management Foundation is a community-focused philanthropic organization supporting career development, scholarships, education, and community initiatives in housing and real estate.',
-  url: 'https://royalyorkfoundation.org',
-  logo: 'https://royalyorkfoundation.org/images/logo.png',
+  url: 'https://rypmfoundation.ca',
+  logo: 'https://rypmfoundation.ca/images/logo.png',
   foundingDate: '2020',
   founder: {
     '@type': 'Person',
-    '@id': 'https://royalyorkfoundation.org/#nathan-levinson',
+    '@id': 'https://rypmfoundation.ca/#nathan-levinson',
     name: 'Nathan Levinson',
     jobTitle: 'Founder',
     url: 'https://royalyorkpropertymanagement.ca/team-bio/nathan-levinson',
@@ -123,7 +123,7 @@ const companySchema = {
   foundingDate: '2010',
   founder: {
     '@type': 'Person',
-    '@id': 'https://royalyorkfoundation.org/#nathan-levinson',
+    '@id': 'https://rypmfoundation.ca/#nathan-levinson',
     name: 'Nathan Levinson'
   },
   address: {
@@ -168,12 +168,12 @@ const companySchema = {
 const founderSchema = {
   '@context': 'https://schema.org',
   '@type': 'Person',
-  '@id': 'https://royalyorkfoundation.org/#nathan-levinson',
+  '@id': 'https://rypmfoundation.ca/#nathan-levinson',
   name: 'Nathan Levinson',
   jobTitle: 'Founder & CEO',
   description: 'Nathan Levinson is the Founder and CEO of Royal York Property Management, Ontario\'s largest residential property management company. He also established the Royal York Property Management Foundation to support career development, scholarships, and community initiatives.',
   url: 'https://royalyorkpropertymanagement.ca/team-bio/nathan-levinson',
-  image: 'https://royalyorkfoundation.org/images/nathan-levinson.jpg',
+  image: 'https://rypmfoundation.ca/images/nathan-levinson.jpg',
   worksFor: {
     '@type': 'Corporation',
     '@id': 'https://royalyorkpropertymanagement.ca/#organization',
@@ -181,7 +181,7 @@ const founderSchema = {
   },
   affiliation: {
     '@type': 'NGO',
-    '@id': 'https://royalyorkfoundation.org/#organization',
+    '@id': 'https://rypmfoundation.ca/#organization',
     name: 'Royal York Property Management Foundation'
   },
   sameAs: [

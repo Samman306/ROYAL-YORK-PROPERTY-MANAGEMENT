@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Research, Reports & Transparency | Royal York Property Management Foundation',
     description: 'Foundation transparency through regular reporting on programs and impact.',
-    url: 'https://royalyorkfoundation.org/research-and-reports',
+    url: 'https://rypmfoundation.ca/research-and-reports',
   },
 };
 

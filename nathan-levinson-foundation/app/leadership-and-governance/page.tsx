@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Leadership & Governance | Royal York Property Management Foundation',
     description: 'The leadership team guiding the Foundation\'s mission of career development, scholarships, and community investment.',
-    url: 'https://royalyorkfoundation.org/leadership-and-governance',
+    url: 'https://rypmfoundation.ca/leadership-and-governance',
   },
 };
 
@@ -33,7 +33,7 @@ const personSchema = {
     {
       '@type': 'NGO',
       name: 'Royal York Property Management Foundation',
-      url: 'https://royalyorkfoundation.org',
+      url: 'https://rypmfoundation.ca',
     },
   ],
   sameAs: [

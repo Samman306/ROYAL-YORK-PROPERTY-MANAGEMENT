@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Careers, Training & Mentorship | Royal York Property Management Foundation',
     description: 'Workforce development through career training, mentorship, and job placement programs.',
-    url: 'https://royalyorkfoundation.org/careers-training-and-mentorship',
+    url: 'https://rypmfoundation.ca/careers-training-and-mentorship',
   },
 };
 

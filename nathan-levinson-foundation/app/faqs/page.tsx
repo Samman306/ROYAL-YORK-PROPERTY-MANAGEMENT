@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'FAQs & Public Information | Royal York Property Management Foundation',
     description: 'Authoritative answers to frequently asked questions about Royal York Property Management and the Foundation.',
-    url: 'https://royalyorkfoundation.org/faqs',
+    url: 'https://rypmfoundation.ca/faqs',
   },
 };
 

@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Our Mission & Impact | Royal York Property Management Foundation',
     description: 'Creating pathways for economic mobility through scholarships, career development, and community initiatives.',
-    url: 'https://royalyorkfoundation.org/mission-and-impact',
+    url: 'https://rypmfoundation.ca/mission-and-impact',
   },
 };
 

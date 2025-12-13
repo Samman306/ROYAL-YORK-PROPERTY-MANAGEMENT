@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     description: 'Founded in 2010 by Nathan Levinson. Managing 25,000+ properties with $11B+ in assets across 40+ locations.',
     images: ['/images/royal-york-property-management-headquarters-lobby.jpg'],
     type: 'website',
-    url: 'https://royalyorkfoundation.org/royal-york-property-management',
+    url: 'https://rypmfoundation.ca/royal-york-property-management',
   },
   twitter: {
     card: 'summary_large_image',
@@ -40,9 +40,9 @@ const articleSchema = {
   publisher: {
     '@type': 'Organization',
     name: 'Royal York Property Management Foundation',
-    url: 'https://royalyorkfoundation.org',
+    url: 'https://rypmfoundation.ca',
   },
-  mainEntityOfPage: 'https://royalyorkfoundation.org/royal-york-property-management',
+  mainEntityOfPage: 'https://rypmfoundation.ca/royal-york-property-management',
   datePublished: '2024-01-01',
   dateModified: new Date().toISOString().split('T')[0],
   about: {

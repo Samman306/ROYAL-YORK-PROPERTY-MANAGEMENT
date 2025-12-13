@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Community Initiatives | Royal York Property Management Foundation',
     description: 'Investing in community programs supporting housing stability and economic opportunity.',
-    url: 'https://royalyorkfoundation.org/community-initiatives',
+    url: 'https://rypmfoundation.ca/community-initiatives',
   },
 };
 

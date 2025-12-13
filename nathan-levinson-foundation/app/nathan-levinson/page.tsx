@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     description: 'From founding Royal York Property Management at 19 to managing $11B+ in assets across 7 countries. Discover Nathan Levinson\'s entrepreneurial journey.',
     images: ['/images/nathan-levinson-ceo-royal-york-property-management-toronto-skyline.jpg'],
     type: 'profile',
-    url: 'https://royalyorkfoundation.org/nathan-levinson',
+    url: 'https://rypmfoundation.ca/nathan-levinson',
   },
   twitter: {
     card: 'summary_large_image',
@@ -29,26 +29,26 @@ export const metadata: Metadata = {
 const personSchema = {
   '@context': 'https://schema.org',
   '@type': 'Person',
-  '@id': 'https://royalyorkfoundation.org/nathan-levinson#person',
+  '@id': 'https://rypmfoundation.ca/nathan-levinson#person',
   name: 'Nathan Levinson',
   givenName: 'Nathan',
   familyName: 'Levinson',
   jobTitle: 'Founder and CEO',
   description: 'Nathan Levinson is the Founder and CEO of Royal York Property Management, Ontario\'s largest residential property management company, and founder of the Royal York Property Management Foundation. He founded Royal York Property Management in 2010 at age 19 and has grown it into a company managing over $11 billion in assets across 7 countries.',
-  image: 'https://royalyorkfoundation.org/images/nathan-levinson-ceo-royal-york-property-management-toronto-skyline.jpg',
-  url: 'https://royalyorkfoundation.org/nathan-levinson',
+  image: 'https://rypmfoundation.ca/images/nathan-levinson-ceo-royal-york-property-management-toronto-skyline.jpg',
+  url: 'https://rypmfoundation.ca/nathan-levinson',
   worksFor: [
     {
       '@type': 'Corporation',
-      '@id': 'https://royalyorkfoundation.org/#company',
+      '@id': 'https://rypmfoundation.ca/#company',
       name: 'Royal York Property Management',
       url: 'https://royalyorkpropertymanagement.ca',
     },
     {
       '@type': 'NGO',
-      '@id': 'https://royalyorkfoundation.org/#organization',
+      '@id': 'https://rypmfoundation.ca/#organization',
       name: 'Royal York Property Management Foundation',
-      url: 'https://royalyorkfoundation.org',
+      url: 'https://rypmfoundation.ca',
     },
   ],
   founder: [
@@ -61,7 +61,7 @@ const personSchema = {
     {
       '@type': 'NGO',
       name: 'Royal York Property Management Foundation',
-      url: 'https://royalyorkfoundation.org',
+      url: 'https://rypmfoundation.ca',
     },
   ],
   knowsAbout: [

@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Contact & Get Involved | Royal York Property Management Foundation',
     description: 'Get in touch with the Foundation for scholarship, career, or partnership inquiries.',
-    url: 'https://royalyorkfoundation.org/contact',
+    url: 'https://rypmfoundation.ca/contact',
   },
 };
 
