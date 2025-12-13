@@ -277,6 +277,157 @@
   display: block;
 }
 
+/* Philosophy Section */
+.philosophySection {
+  padding: 120px 0;
+  background: linear-gradient(180deg, #1a2a3a 0%, #0f1923 100%);
+  color: #ffffff;
+}
+
+.philosophySection .sectionTitle {
+  color: #ffffff;
+}
+
+.philosophyGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.philosophyCard {
+  padding: 40px;
+  border: 1px solid rgba(201, 162, 39, 0.2);
+  transition: all 0.3s ease;
+}
+
+.philosophyCard:hover {
+  border-color: #c9a227;
+  transform: translateY(-5px);
+}
+
+.philosophyNumber {
+  display: block;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #c9a227;
+  margin-bottom: 16px;
+}
+
+.philosophyCard h3 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 12px;
+}
+
+.philosophyCard p {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+/* Timeline Section */
+.timelineSection {
+  padding: 120px 0;
+  background-color: #f8f7f4;
+}
+
+.timelineSection .sectionTitle {
+  color: #0f1923;
+}
+
+.timelineSection .timeline {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.timelineSection .timelineItem {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  gap: 40px;
+  padding: 30px 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.timelineSection .timelineItem:last-child {
+  border-bottom: none;
+}
+
+.timelineSection .year {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #c9a227;
+}
+
+.timelineSection .timelineContent h3 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: #0f1923;
+  margin-bottom: 8px;
+}
+
+.timelineSection .timelineContent p {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #243447;
+}
+
+/* Company Section */
+.companySection {
+  padding: 120px 0;
+  background-color: #ffffff;
+}
+
+.companyGrid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.companyContent h2 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 2.25rem;
+  font-weight: 600;
+  color: #0f1923;
+  margin-bottom: 24px;
+}
+
+.companyContent .goldLine {
+  margin: 0 0 32px 0;
+}
+
+.companyContent p {
+  font-size: 1.1rem;
+  line-height: 1.85;
+  color: #243447;
+  margin-bottom: 20px;
+}
+
+.companyImage img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.learnMore {
+  display: inline-block;
+  margin-top: 16px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #c9a227;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.learnMore:hover {
+  color: #d4b44a;
+}
+
 /* Foundation Section */
 .foundationSection {
   padding: 120px 0;
@@ -358,6 +509,97 @@
   transform: translateY(-2px);
 }
 
+.ctaButtonSecondary {
+  display: inline-block;
+  padding: 16px 40px;
+  margin-left: 20px;
+  background-color: transparent;
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border: 2px solid #ffffff;
+  transition: all 0.3s ease;
+}
+
+.ctaButtonSecondary:hover {
+  background-color: #ffffff;
+  color: #0f1923;
+}
+
+/* Quote Section */
+.quoteSection {
+  padding: 100px 0;
+  background-color: #0f1923;
+}
+
+.featuredQuote {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+  position: relative;
+}
+
+.featuredQuote .quoteIcon {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 8rem;
+  color: #c9a227;
+  line-height: 0;
+  display: block;
+  margin-bottom: 30px;
+  opacity: 0.5;
+}
+
+.featuredQuote p {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-style: italic;
+  color: #ffffff;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.featuredQuote cite {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #c9a227;
+  font-style: normal;
+}
+
+/* FAQ Section */
+.faqSection {
+  padding: 120px 0;
+  background-color: #ffffff;
+}
+
+.faqGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+}
+
+.faqItem {
+  padding: 30px;
+  background-color: #f8f7f4;
+  border-left: 4px solid #c9a227;
+}
+
+.faqItem h3 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #0f1923;
+  margin-bottom: 12px;
+}
+
+.faqItem p {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: #243447;
+}
+
 /* Gallery Section */
 .gallerySection {
   padding: 120px 0;
@@ -366,7 +608,7 @@
 
 .gallery {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 20px;
 }
 
@@ -448,7 +690,8 @@
 /* Responsive */
 @media (max-width: 1024px) {
   .bioGrid,
-  .leadershipGrid {
+  .leadershipGrid,
+  .companyGrid {
     gap: 60px;
   }
 
@@ -461,6 +704,14 @@
     grid-template-columns: repeat(2, 1fr);
   }
 
+  .philosophyGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .faqGrid {
+    grid-template-columns: 1fr;
+  }
+
   .gallery {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -468,7 +719,8 @@
 
 @media (max-width: 768px) {
   .bioGrid,
-  .leadershipGrid {
+  .leadershipGrid,
+  .companyGrid {
     grid-template-columns: 1fr;
     gap: 48px;
   }
@@ -478,11 +730,13 @@
     margin: 0 auto;
   }
 
-  .leadershipImage {
+  .leadershipImage,
+  .companyImage {
     order: -1;
   }
 
-  .timelineItem {
+  .timelineItem,
+  .timelineSection .timelineItem {
     grid-template-columns: 1fr;
     gap: 16px;
   }
@@ -491,8 +745,34 @@
     grid-template-columns: 1fr;
   }
 
+  .philosophyGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .statsGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+
+  .ctaButtonSecondary {
+    margin-left: 0;
+    margin-top: 16px;
+  }
+
+  .ctaWrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+}
+
+@media (max-width: 480px) {
   .statsGrid {
     grid-template-columns: 1fr;
-    gap: 24px;
+  }
+
+  .gallery {
+    grid-template-columns: 1fr;
   }
 }

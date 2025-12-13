@@ -273,15 +273,127 @@
   color: #243447;
 }
 
-/* Team Section */
-.teamSection {
+/* Markets Section */
+.marketsSection {
+  padding: 100px 0;
+  background-color: #ffffff;
+}
+
+.marketsIntro {
+  text-align: center;
+  font-size: 1.15rem;
+  color: #243447;
+  max-width: 700px;
+  margin: -24px auto 60px;
+  line-height: 1.7;
+}
+
+.marketsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.marketRegion {
+  padding: 40px;
+  background-color: #f8f7f4;
+  border-top: 3px solid #c9a227;
+}
+
+.marketRegion h3 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #0f1923;
+  margin-bottom: 20px;
+}
+
+.marketRegion ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.marketRegion li {
+  padding: 8px 0;
+  font-size: 1rem;
+  color: #243447;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.marketRegion li:last-child {
+  border-bottom: none;
+}
+
+/* Technology Section */
+.technologySection {
   padding: 120px 0;
-  background: linear-gradient(180deg, #1a2a3a 0%, #0f1923 100%);
+  background: linear-gradient(135deg, #0f1923 0%, #1a2a3a 100%);
   color: #ffffff;
 }
 
-.teamSection .sectionTitle {
+.techGrid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.techContent h2 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 2.25rem;
+  font-weight: 600;
   color: #ffffff;
+  margin-bottom: 24px;
+}
+
+.techContent .goldLine {
+  margin: 0 0 32px 0;
+}
+
+.techContent p {
+  font-size: 1.1rem;
+  line-height: 1.85;
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 30px;
+}
+
+.techFeatures {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.techFeatures li {
+  padding: 12px 0;
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.8);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.techFeatures li:last-child {
+  border-bottom: none;
+}
+
+.techFeatures strong {
+  color: #c9a227;
+}
+
+.techImage img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Team Section */
+.teamSection {
+  padding: 120px 0;
+  background-color: #f8f7f4;
+  color: #0f1923;
+}
+
+.teamSection .sectionTitle {
+  color: #0f1923;
 }
 
 .teamImages {
@@ -409,8 +521,150 @@
   background-color: #d4b44a;
 }
 
+/* Why Choose Section */
+.whyChooseSection {
+  padding: 120px 0;
+  background: linear-gradient(180deg, #1a2a3a 0%, #0f1923 100%);
+  color: #ffffff;
+}
+
+.whyChooseSection .sectionTitle {
+  color: #ffffff;
+}
+
+.reasonsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.reasonCard {
+  padding: 40px;
+  border: 1px solid rgba(201, 162, 39, 0.2);
+  transition: all 0.3s ease;
+}
+
+.reasonCard:hover {
+  border-color: #c9a227;
+  transform: translateY(-5px);
+}
+
+.reasonNumber {
+  display: block;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #c9a227;
+  margin-bottom: 16px;
+}
+
+.reasonCard h3 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 12px;
+}
+
+.reasonCard p {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+/* FAQ Section */
+.faqSection {
+  padding: 120px 0;
+  background-color: #ffffff;
+}
+
+.faqGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+}
+
+.faqItem {
+  padding: 30px;
+  background-color: #f8f7f4;
+  border-left: 4px solid #c9a227;
+}
+
+.faqItem h3 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #0f1923;
+  margin-bottom: 12px;
+}
+
+.faqItem p {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: #243447;
+}
+
+/* Timeline Section */
+.timelineSection {
+  padding: 120px 0;
+  background-color: #f8f7f4;
+}
+
+.timeline {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.timelineItem {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  gap: 40px;
+  padding: 30px 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.timelineItem:last-child {
+  border-bottom: none;
+}
+
+.year {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #c9a227;
+}
+
+.timelineContent h3 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: #0f1923;
+  margin-bottom: 8px;
+}
+
+.timelineContent p {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #243447;
+}
+
 /* Responsive */
 @media (max-width: 1024px) {
+  .marketsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .techGrid {
+    gap: 60px;
+  }
+
+  .reasonsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .faqGrid {
+    grid-template-columns: 1fr;
+  }
   .storyGrid,
   .founderGrid {
     gap: 60px;
@@ -427,7 +681,8 @@
 
 @media (max-width: 768px) {
   .storyGrid,
-  .founderGrid {
+  .founderGrid,
+  .techGrid {
     grid-template-columns: 1fr;
     gap: 48px;
   }
@@ -438,7 +693,7 @@
   }
 
   .statsGrid {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, 1fr);
     gap: 20px;
   }
 
@@ -447,6 +702,29 @@
   }
 
   .teamImages {
+    grid-template-columns: 1fr;
+  }
+
+  .marketsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .reasonsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .timelineItem {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .year {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .statsGrid {
     grid-template-columns: 1fr;
   }
 }
