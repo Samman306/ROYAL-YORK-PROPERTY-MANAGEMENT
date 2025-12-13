@@ -1,7 +1,6 @@
 import { Metadata } from 'next';
 import Programs from '@/components/Programs';
 import CTA from '@/components/CTA';
-import styles from './page.module.css';
 
 export const metadata: Metadata = {
   title: 'Foundation Programs | Nathan Levinson Foundation | Grants & Scholarships',
@@ -19,18 +18,7 @@ export const metadata: Metadata = {
 
 export default function ProgramsPage() {
   return (
-    <main className={styles.main}>
-      <section className={styles.hero}>
-        <div className={styles.container}>
-          <span className={styles.overline}>Our Programs</span>
-          <h1>Pathways to Success</h1>
-          <p>
-            The Nathan Levinson Foundation offers multiple programs designed to support
-            entrepreneurs, students, and communities at every stage of their journey.
-          </p>
-        </div>
-      </section>
-
+    <main>
       <Programs />
       <CTA />
     </main>
