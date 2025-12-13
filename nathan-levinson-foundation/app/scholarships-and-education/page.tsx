@@ -6,7 +6,7 @@ import styles from './page.module.css';
 export const metadata: Metadata = {
   title: 'Scholarships & Education | Royal York Property Management Foundation',
   description: 'The Royal York Property Management Foundation provides scholarships and educational funding for students pursuing careers in real estate, property management, business, and trades. Apply for scholarships today.',
-  keywords: 'Royal York Property Management scholarships, real estate scholarships, property management education, career scholarships, Nathan Levinson Foundation scholarships, housing industry education',
+  keywords: 'Royal York Property Management scholarships, real estate scholarships, property management education, career scholarships, Royal York Property Management Foundation scholarships, housing industry education',
   alternates: {
     canonical: '/scholarships-and-education',
   },

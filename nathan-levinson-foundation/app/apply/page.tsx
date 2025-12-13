@@ -3,12 +3,12 @@ import CTA from '@/components/CTA';
 import styles from './page.module.css';
 
 export const metadata: Metadata = {
-  title: 'Apply for Funding | Nathan Levinson Foundation | Grants & Scholarships',
-  description: 'Apply for grants and scholarships from the Nathan Levinson Foundation. Young Founders Grant ($10K-$25K), Future Leaders Scholarship, Community Impact Fund applications open now.',
-  keywords: 'apply for grant, Nathan Levinson Foundation application, young entrepreneur grant application, scholarship application Canada, startup funding application',
+  title: 'Apply for Funding | Royal York Property Management Foundation | Grants & Scholarships',
+  description: 'Apply for grants and scholarships from the Royal York Property Management Foundation. Young Founders Grant ($10K-$25K), Future Leaders Scholarship, Community Impact Fund applications open now.',
+  keywords: 'apply for grant, Royal York Property Management Foundation application, young entrepreneur grant application, scholarship application Canada, startup funding application',
   openGraph: {
-    title: 'Apply for Funding | Nathan Levinson Foundation',
-    description: 'Apply for grants up to $25,000, scholarships, and community funding from the Nathan Levinson Foundation.',
+    title: 'Apply for Funding | Royal York Property Management Foundation',
+    description: 'Apply for grants up to $25,000, scholarships, and community funding from the Royal York Property Management Foundation.',
     type: 'website',
   },
   alternates: {
@@ -25,7 +25,7 @@ export default function ApplyPage() {
           <h1>Start Your Application</h1>
           <p>
             Ready to take the next step? Apply for funding, scholarships,
-            or mentorship opportunities through the Nathan Levinson Foundation.
+            or mentorship opportunities through the Royal York Property Management Foundation.
           </p>
         </div>
       </section>

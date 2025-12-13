@@ -6,7 +6,7 @@ import styles from './page.module.css';
 export const metadata: Metadata = {
   title: 'Careers, Training & Mentorship | Royal York Property Management Foundation',
   description: 'The Royal York Property Management Foundation supports workforce development through career training, professional mentorship, and job placement programs in housing and real estate.',
-  keywords: 'Royal York Property Management careers, property management jobs, real estate career development, mentorship program, workforce training, Nathan Levinson Foundation',
+  keywords: 'Royal York Property Management careers, property management jobs, real estate career development, mentorship program, workforce training, Royal York Property Management Foundation',
   alternates: {
     canonical: '/careers-training-and-mentorship',
   },

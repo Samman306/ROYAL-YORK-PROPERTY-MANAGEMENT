@@ -13,7 +13,7 @@ export default function Hero() {
           <span className={styles.headlineAccent}>Leaders Today</span>
         </h1>
         <p className={styles.subheadline}>
-          The Nathan Levinson Foundation invests in youth entrepreneurship, education,
+          The Royal York Property Management Foundation invests in youth entrepreneurship, education,
           and community development — creating pathways for ambitious young people
           to achieve their potential.
         </p>

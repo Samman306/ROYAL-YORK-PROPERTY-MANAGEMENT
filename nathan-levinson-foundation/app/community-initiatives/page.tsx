@@ -6,7 +6,7 @@ import styles from './page.module.css';
 export const metadata: Metadata = {
   title: 'Community Initiatives | Royal York Property Management Foundation',
   description: 'The Royal York Property Management Foundation invests in local and international community programs supporting housing stability, neighborhood development, and economic opportunity.',
-  keywords: 'Royal York Property Management community, community initiatives, housing stability, neighborhood development, Nathan Levinson Foundation, community investment',
+  keywords: 'Royal York Property Management community, community initiatives, housing stability, neighborhood development, Royal York Property Management Foundation, community investment',
   alternates: {
     canonical: '/community-initiatives',
   },

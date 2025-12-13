@@ -1,10 +1,10 @@
-# Nathan Levinson Foundation Website
+# Royal York Property Management Foundation Website
 
 A premium foundation website built with Next.js 14, featuring a sophisticated design with a navy and gold color palette.
 
 ## About
 
-The Nathan Levinson Foundation invests in youth entrepreneurship, education, and community development — creating pathways for ambitious young people to achieve their potential.
+The Royal York Property Management Foundation invests in youth entrepreneurship, education, and community development — creating pathways for ambitious young people to achieve their potential.
 
 ## Tech Stack
 
@@ -104,4 +104,4 @@ The static files will be in the `out/` directory.
 
 ## License
 
-© 2024 Nathan Levinson Foundation. All rights reserved.
+© 2024 Royal York Property Management Foundation. All rights reserved.

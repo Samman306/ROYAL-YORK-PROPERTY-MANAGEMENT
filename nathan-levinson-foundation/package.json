@@ -1,7 +1,7 @@
 {
   "name": "nathan-levinson-foundation",
   "version": "1.0.0",
-  "description": "The Nathan Levinson Foundation - Building Tomorrow's Leaders Today",
+  "description": "The Royal York Property Management Foundation - Building Tomorrow's Leaders Today",
   "private": true,
   "scripts": {
     "dev": "next dev",
