@@ -9,7 +9,7 @@ export default function About() {
             <div className={styles.imageContainer}>
               <div className={styles.goldBorder}></div>
               <img
-                src="/images/nathan-levinson-founder.jpg"
+                src="/images/nathan-levinson-founder-royal-york-property-management-executive.jpg"
                 alt="Nathan Levinson, Founder of Royal York Property Management and the Nathan Levinson Foundation, in his Toronto office"
                 className={styles.founderImage}
               />
