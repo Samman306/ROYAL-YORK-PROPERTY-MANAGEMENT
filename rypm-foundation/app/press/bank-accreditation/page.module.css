@@ -1,0 +1,605 @@
+/* Bank Accreditation Article - Enterprise Press Release Styling */
+
+.main {
+  padding-top: 105px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Article Structure */
+.article {
+  background-color: #ffffff;
+}
+
+/* Article Header */
+.articleHeader {
+  padding: 80px 24px 60px;
+  background: linear-gradient(135deg, #044d8c 0%, #112c4a 100%);
+  color: #ffffff;
+}
+
+.articleMeta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.875rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.category {
+  background-color: rgba(255, 255, 255, 0.15);
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.75rem;
+}
+
+.divider {
+  opacity: 0.5;
+}
+
+.articleTitle {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 24px;
+  max-width: 900px;
+}
+
+.articleSubtitle {
+  font-family: 'Inter', sans-serif;
+  font-size: 1.25rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.9);
+  max-width: 800px;
+}
+
+/* Featured Image */
+.featuredImage {
+  position: relative;
+  width: 100%;
+  height: 500px;
+  background-color: #112c4a;
+}
+
+/* Article Body */
+.articleBody {
+  padding: 80px 0 100px;
+}
+
+.articleBody .container {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 60px;
+  align-items: start;
+}
+
+/* Main Content */
+.content {
+  max-width: 100%;
+}
+
+.content p {
+  font-family: 'Inter', sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.85;
+  color: #374151;
+  margin-bottom: 24px;
+}
+
+.content a {
+  color: #044d8c;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.content a:hover {
+  color: #033a6a;
+}
+
+.lead {
+  font-size: 1.35rem !important;
+  font-weight: 500;
+  color: #111827 !important;
+  line-height: 1.7 !important;
+  border-left: 4px solid #044d8c;
+  padding-left: 24px;
+  margin-bottom: 40px !important;
+}
+
+.content h2 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #111827;
+  margin-top: 56px;
+  margin-bottom: 24px;
+  line-height: 1.3;
+}
+
+.content h2:first-of-type {
+  margin-top: 40px;
+}
+
+/* Pull Quote */
+.pullQuote {
+  margin: 48px 0;
+  padding: 32px 40px;
+  background: linear-gradient(135deg, #f0f7ff 0%, #e8f4fd 100%);
+  border-left: 4px solid #044d8c;
+  border-radius: 0 12px 12px 0;
+}
+
+.pullQuote p {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1.25rem !important;
+  font-weight: 500;
+  color: #111827 !important;
+  line-height: 1.6 !important;
+  margin-bottom: 16px !important;
+  font-style: italic;
+}
+
+.pullQuote cite {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.938rem;
+  font-weight: 600;
+  color: #044d8c;
+  font-style: normal;
+}
+
+/* Article Figure */
+.articleFigure {
+  margin: 48px 0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.1);
+}
+
+.articleFigure img {
+  border-radius: 12px 12px 0 0;
+}
+
+.articleFigure figcaption {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.938rem;
+  color: #6b7280;
+  padding: 16px 20px;
+  background-color: #f9fafb;
+  border-top: 1px solid #e5e7eb;
+  line-height: 1.6;
+}
+
+/* Stats Section */
+.statsSection {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin: 56px 0;
+  padding: 40px;
+  background: linear-gradient(135deg, #044d8c 0%, #112c4a 100%);
+  border-radius: 16px;
+}
+
+.stat {
+  text-align: center;
+  color: #ffffff;
+}
+
+.statNumber {
+  display: block;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 2.25rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.statLabel {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.875rem;
+  opacity: 0.9;
+}
+
+/* About Section */
+.aboutSection {
+  margin-top: 64px;
+  padding: 40px;
+  background-color: #f9fafb;
+  border-radius: 16px;
+  border: 1px solid #e5e7eb;
+}
+
+.aboutSection h2 {
+  margin-top: 0 !important;
+  margin-bottom: 20px !important;
+  font-size: 1.5rem !important;
+}
+
+.aboutSection p {
+  margin-bottom: 16px !important;
+}
+
+.aboutLinks {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.aboutLinks a {
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  color: #044d8c;
+}
+
+.linkDivider {
+  margin: 0 12px;
+  color: #9ca3af;
+}
+
+/* Contact Info */
+.contactInfo {
+  margin-top: 40px;
+  padding: 32px;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+}
+
+.contactInfo h3 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 16px;
+}
+
+.contactInfo address {
+  font-family: 'Inter', sans-serif;
+  font-style: normal;
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #4b5563;
+}
+
+.contactInfo a {
+  color: #044d8c;
+  text-decoration: none;
+}
+
+.contactInfo a:hover {
+  text-decoration: underline;
+}
+
+/* Social Section */
+.socialSection {
+  margin-top: 40px;
+}
+
+.socialSection h3 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 16px;
+}
+
+.socialGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.socialLink {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #f3f4f6;
+  border-radius: 8px;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #374151;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.socialLink:hover {
+  background-color: #044d8c;
+  color: #ffffff;
+}
+
+/* Founder Section */
+.founderSection {
+  margin-top: 32px;
+  padding: 24px;
+  background-color: #f9fafb;
+  border-radius: 12px;
+}
+
+.founderSection h3 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 12px;
+}
+
+.founderLinks {
+  display: flex;
+  gap: 16px;
+}
+
+.founderLinks a {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.938rem;
+  font-weight: 600;
+  color: #044d8c;
+  text-decoration: none;
+}
+
+.founderLinks a:hover {
+  text-decoration: underline;
+}
+
+/* Sidebar */
+.sidebar {
+  position: sticky;
+  top: 130px;
+}
+
+.sidebarCard {
+  padding: 28px;
+  background-color: #f9fafb;
+  border-radius: 12px;
+  margin-bottom: 24px;
+  border: 1px solid #e5e7eb;
+}
+
+.sidebarCard h3 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #044d8c;
+}
+
+.sidebarCard ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebarCard li {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.938rem;
+  color: #4b5563;
+  line-height: 1.6;
+  padding: 10px 0;
+  border-bottom: 1px solid #e5e7eb;
+  position: relative;
+  padding-left: 16px;
+}
+
+.sidebarCard li:last-child {
+  border-bottom: none;
+}
+
+.sidebarCard li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 6px;
+  height: 6px;
+  background-color: #044d8c;
+  border-radius: 50%;
+}
+
+.relatedNav {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.relatedNav a {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.938rem;
+  color: #044d8c;
+  text-decoration: none;
+  padding: 12px 0;
+  border-bottom: 1px solid #e5e7eb;
+  transition: color 0.2s ease;
+}
+
+.relatedNav a:last-child {
+  border-bottom: none;
+}
+
+.relatedNav a:hover {
+  color: #033a6a;
+}
+
+.factsList {
+  margin: 0;
+}
+
+.factsList dt {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.813rem;
+  font-weight: 600;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  margin-bottom: 4px;
+}
+
+.factsList dd {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #111827;
+  margin: 0 0 16px 0;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.factsList dd:last-child {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+/* CTA Section */
+.cta {
+  padding: 100px 0;
+  background: linear-gradient(135deg, #112c4a 0%, #044d8c 100%);
+  text-align: center;
+  color: #ffffff;
+}
+
+.cta h2 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: clamp(1.75rem, 4vw, 2.25rem);
+  font-weight: 800;
+  margin-bottom: 16px;
+}
+
+.cta p {
+  font-family: 'Inter', sans-serif;
+  font-size: 1.125rem;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 32px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.ctaButtons {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .articleBody .container {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    position: static;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .sidebarCard {
+    margin-bottom: 0;
+  }
+
+  .statsSection {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .main {
+    padding-top: 90px;
+  }
+
+  .articleHeader {
+    padding: 60px 20px 48px;
+  }
+
+  .articleTitle {
+    font-size: 1.75rem;
+  }
+
+  .articleSubtitle {
+    font-size: 1.063rem;
+  }
+
+  .featuredImage {
+    height: 300px;
+  }
+
+  .articleBody {
+    padding: 48px 0 60px;
+  }
+
+  .content p {
+    font-size: 1rem;
+  }
+
+  .lead {
+    font-size: 1.125rem !important;
+    padding-left: 16px;
+  }
+
+  .content h2 {
+    font-size: 1.35rem;
+    margin-top: 40px;
+  }
+
+  .pullQuote {
+    margin: 32px 0;
+    padding: 24px;
+  }
+
+  .pullQuote p {
+    font-size: 1.063rem !important;
+  }
+
+  .statsSection {
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    padding: 24px;
+    margin: 40px 0;
+  }
+
+  .statNumber {
+    font-size: 1.75rem;
+  }
+
+  .statLabel {
+    font-size: 0.75rem;
+  }
+
+  .sidebar {
+    grid-template-columns: 1fr;
+  }
+
+  .aboutSection {
+    padding: 24px;
+  }
+
+  .socialGrid {
+    gap: 8px;
+  }
+
+  .socialLink {
+    padding: 8px 16px;
+    font-size: 0.813rem;
+  }
+
+  .cta {
+    padding: 60px 0;
+  }
+
+  .ctaButtons {
+    flex-direction: column;
+    align-items: center;
+  }
+}

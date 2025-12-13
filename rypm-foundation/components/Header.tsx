@@ -70,6 +70,9 @@ export default function Header() {
             <Link href="/royal-york-property-management" className={styles.navLink} onClick={closeMobileMenu}>
               About RYPM
             </Link>
+            <Link href="/media-and-press" className={styles.navLink} onClick={closeMobileMenu}>
+              News
+            </Link>
             <Link href="/faqs" className={styles.navLink} onClick={closeMobileMenu}>
               FAQs
             </Link>
