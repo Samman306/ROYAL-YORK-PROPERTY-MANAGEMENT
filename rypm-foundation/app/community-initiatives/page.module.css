@@ -1,45 +1,249 @@
-.main { padding-top: 80px; }
-.hero { padding: 100px 24px 80px; background: linear-gradient(135deg, #0f1923 0%, #1a2a3a 100%); text-align: center; color: #ffffff; }
+/* Community Initiatives Page - RYPM Corporate Blue Theme */
+
+.main { padding-top: 105px; }
+
+.hero {
+  padding: 100px 24px 80px;
+  background: linear-gradient(135deg, #044d8c 0%, #112c4a 100%);
+  text-align: center;
+  color: #ffffff;
+}
+
 .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
-.overline { display: block; font-size: 0.85rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); margin-bottom: 16px; }
-.hero h1 { font-size: clamp(2.5rem, 5vw, 3.5rem); margin-bottom: 24px; }
-.heroSubtitle { font-size: 1.25rem; max-width: 700px; margin: 0 auto; opacity: 0.9; line-height: 1.7; }
-.overview { padding: 100px 0; background-color: var(--off-white); }
+
+.overline {
+  display: inline-block;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.813rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.15);
+  padding: 8px 20px;
+  border-radius: 24px;
+  margin-bottom: 16px;
+}
+
+.hero h1 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  font-weight: 800;
+  margin-bottom: 24px;
+  color: #ffffff;
+}
+
+.heroSubtitle {
+  font-family: 'Inter', sans-serif;
+  font-size: 1.25rem;
+  max-width: 700px;
+  margin: 0 auto;
+  opacity: 0.9;
+  line-height: 1.7;
+}
+
+.overview {
+  padding: 100px 0;
+  background-color: #ffffff;
+}
+
 .overviewContent { max-width: 800px; margin: 0 auto; }
-.overviewContent h2 { font-size: clamp(2rem, 4vw, 2.5rem); color: var(--navy-dark); margin-bottom: 24px; text-align: center; }
-.overviewContent p { font-size: 1.15rem; line-height: 1.8; color: #444; margin-bottom: 20px; }
-.overviewContent a { color: var(--gold-dark); text-decoration: underline; }
-.focus { padding: 120px 0; background: linear-gradient(180deg, #1a2a3a 0%, #0f1923 100%); color: #ffffff; }
-.sectionHeader { text-align: center; margin-bottom: 60px; }
-.sectionHeader h2 { margin-bottom: 16px; }
-.focusGrid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 30px; }
-.focusCard { background-color: rgba(255, 255, 255, 0.05); padding: 40px; border: 1px solid rgba(255, 255, 255, 0.1); }
-.focusCard h3 { font-size: 1.35rem; color: var(--gold); margin-bottom: 16px; }
-.focusCard p { line-height: 1.7; opacity: 0.9; }
-.approach { padding: 100px 0; background-color: #ffffff; }
-.approachGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
-.approachCard { padding: 40px; background-color: var(--off-white); border-left: 4px solid var(--gold); }
-.approachCard h3 { font-size: 1.25rem; color: var(--navy-dark); margin-bottom: 16px; }
-.approachCard p { color: #555; line-height: 1.7; }
-.connection { padding: 100px 0; background-color: var(--gold); color: var(--navy-dark); }
-.connection .overline { color: var(--navy-dark); opacity: 0.7; }
+
+.overviewContent h2 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: clamp(2rem, 4vw, 2.5rem);
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.overviewContent p {
+  font-family: 'Inter', sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.8;
+  color: #4b5563;
+  margin-bottom: 20px;
+}
+
+.overviewContent a { color: #044d8c; font-weight: 600; }
+
+.focus {
+  padding: 100px 0;
+  background-color: #f9fafb;
+}
+
+.sectionHeader {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.sectionHeader .overline {
+  color: #044d8c;
+  background-color: rgba(4, 77, 140, 0.1);
+}
+
+.sectionHeader h2 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: clamp(1.875rem, 4vw, 2.5rem);
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: #111827;
+}
+
+.sectionHeader p {
+  font-family: 'Inter', sans-serif;
+  max-width: 600px;
+  margin: 0 auto;
+  color: #6b7280;
+}
+
+.focusGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.focusCard {
+  background-color: #ffffff;
+  padding: 40px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.focusCard:hover {
+  transform: translateY(-5px);
+  border-color: #044d8c;
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.1);
+}
+
+.focusCard h3 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #044d8c;
+  margin-bottom: 16px;
+}
+
+.focusCard p {
+  font-family: 'Inter', sans-serif;
+  line-height: 1.7;
+  color: #4b5563;
+}
+
+.approach {
+  padding: 100px 0;
+  background-color: #ffffff;
+}
+
+.approachGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.approachCard {
+  padding: 40px;
+  background-color: #f9fafb;
+  border-left: 4px solid #044d8c;
+  border-radius: 0 12px 12px 0;
+}
+
+.approachCard h3 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 16px;
+}
+
+.approachCard p {
+  font-family: 'Inter', sans-serif;
+  color: #4b5563;
+  line-height: 1.7;
+}
+
+.connection {
+  padding: 100px 0;
+  background-color: #044d8c;
+  color: #ffffff;
+}
+
+.connection .overline {
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
 .connectionContent { max-width: 800px; margin: 0 auto; text-align: center; }
-.connectionContent h2 { font-size: clamp(2rem, 4vw, 2.5rem); margin-bottom: 24px; }
-.connectionContent p { font-size: 1.15rem; line-height: 1.8; margin-bottom: 40px; }
-.connectionContent a { color: var(--navy-dark); text-decoration: underline; font-weight: 600; }
+
+.connectionContent h2 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: clamp(2rem, 4vw, 2.5rem);
+  font-weight: 700;
+  margin-bottom: 24px;
+  color: #ffffff;
+}
+
+.connectionContent p {
+  font-family: 'Inter', sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.8;
+  margin-bottom: 40px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.connectionContent a { color: #ffffff; text-decoration: underline; font-weight: 600; }
+
 .connectionStats { display: flex; justify-content: center; gap: 60px; }
+
 .stat { text-align: center; }
-.statNumber { display: block; font-family: var(--font-serif); font-size: 2.5rem; font-weight: 700; margin-bottom: 8px; }
-.statLabel { font-size: 0.9rem; }
-.cta { padding: 100px 0; background: linear-gradient(135deg, #0f1923 0%, #1a2a3a 100%); color: #ffffff; text-align: center; }
-.cta h2 { font-size: clamp(2rem, 4vw, 2.5rem); margin-bottom: 20px; }
-.cta p { max-width: 600px; margin: 0 auto 40px; opacity: 0.9; }
+
+.statNumber {
+  display: block;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+  color: #ffffff;
+}
+
+.statLabel {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.cta {
+  padding: 100px 0;
+  background: linear-gradient(135deg, #112c4a 0%, #044d8c 100%);
+  color: #ffffff;
+  text-align: center;
+}
+
+.cta h2 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: clamp(2rem, 4vw, 2.5rem);
+  font-weight: 800;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+.cta p {
+  font-family: 'Inter', sans-serif;
+  max-width: 600px;
+  margin: 0 auto 40px;
+  opacity: 0.9;
+}
+
 .ctaButtons { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+
 @media (max-width: 768px) {
+  .main { padding-top: 90px; }
   .focusGrid { grid-template-columns: 1fr; }
   .approachGrid { grid-template-columns: 1fr; }
   .connectionStats { flex-direction: column; gap: 30px; }
   .overview, .focus, .approach, .connection { padding: 80px 0; }
-  .cta { padding: 60px 0; }
+  .cta { padding: 80px 0; }
   .ctaButtons { flex-direction: column; align-items: center; }
 }
