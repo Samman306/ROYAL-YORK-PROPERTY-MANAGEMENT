@@ -234,7 +234,7 @@ export default function RoyalYorkPropertyManagementPage() {
                   growth strategy and continues to drive the company&apos;s expansion into new markets
                   while maintaining the service quality that has defined its success.
                 </p>
-                <Link href="/leadership-and-governance" className="btn btn-outline-gold">
+                <Link href="/leadership-and-governance" className="btn btn-secondary">
                   Foundation Leadership
                 </Link>
               </div>
@@ -385,7 +385,7 @@ export default function RoyalYorkPropertyManagementPage() {
                 <Link href="/scholarships-and-education" className="btn btn-secondary-white">
                   Scholarships & Education
                 </Link>
-                <Link href="/faqs" className="btn btn-outline-gold">
+                <Link href="/faqs" className="btn btn-secondary-white">
                   FAQs & Public Information
                 </Link>
               </div>

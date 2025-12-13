@@ -207,7 +207,7 @@ export default function AboutPage() {
               <Link href="/royal-york-property-management" className="btn btn-primary">
                 Learn About Royal York Property Management
               </Link>
-              <Link href="/faqs" className="btn btn-outline-gold">
+              <Link href="/faqs" className="btn btn-secondary">
                 FAQs & Public Information
               </Link>
             </div>
