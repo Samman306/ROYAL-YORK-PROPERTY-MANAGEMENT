@@ -1,6 +1,8 @@
+/* Footer - RYPM Corporate Style */
+
 .footer {
   padding: 80px 0 40px;
-  background-color: #0f1923;
+  background-color: #112c4a;
   color: #ffffff;
 }
 
@@ -31,53 +33,50 @@
 }
 
 .logoIcon {
-  width: 48px;
-  height: 48px;
-  background: linear-gradient(135deg, #c9a227, #d4b44a);
-  color: #0f1923;
-  font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: 1.25rem;
+  width: 44px;
+  height: 44px;
+  background-color: #044d8c;
+  border-radius: 8px;
+  color: #ffffff;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1rem;
   font-weight: 700;
   display: flex;
   align-items: center;
   justify-content: center;
-  letter-spacing: -0.02em;
 }
 
 .logoText {
   display: flex;
   flex-direction: column;
-  line-height: 1.1;
+  line-height: 1.2;
 }
 
 .logoName {
-  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-family: 'Plus Jakarta Sans', sans-serif;
   font-size: 1.125rem;
-  font-weight: 600;
+  font-weight: 700;
   color: #ffffff;
-  letter-spacing: 0.02em;
 }
 
 .logoFoundation {
-  font-family: 'Source Sans 3', sans-serif;
-  font-size: 0.7rem;
-  font-weight: 600;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  color: #c9a227;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.688rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.7);
 }
 
 .brandDescription {
-  font-family: 'Source Sans 3', sans-serif;
-  font-size: 0.95rem;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.938rem;
   line-height: 1.7;
-  color: rgba(255, 255, 255, 0.6);
+  color: rgba(255, 255, 255, 0.7);
   margin-bottom: 24px;
 }
 
 .social {
   display: flex;
-  gap: 16px;
+  gap: 12px;
 }
 
 .socialLink {
@@ -86,14 +85,15 @@
   justify-content: center;
   width: 40px;
   height: 40px;
-  background-color: rgba(255, 255, 255, 0.05);
-  color: rgba(255, 255, 255, 0.7);
-  transition: all 0.3s ease;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  color: rgba(255, 255, 255, 0.8);
+  transition: all 0.2s ease;
 }
 
 .socialLink:hover {
-  background-color: #c9a227;
-  color: #0f1923;
+  background-color: #044d8c;
+  color: #ffffff;
 }
 
 /* Links Columns */
@@ -102,13 +102,11 @@
 }
 
 .columnTitle {
-  font-family: 'Source Sans 3', sans-serif;
-  font-size: 0.85rem;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.875rem;
   font-weight: 600;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: #c9a227;
-  margin-bottom: 24px;
+  color: #ffffff;
+  margin-bottom: 20px;
 }
 
 .linksList {
@@ -118,12 +116,12 @@
 }
 
 .linksList li {
-  margin-bottom: 14px;
+  margin-bottom: 12px;
 }
 
 .linksList a {
-  font-family: 'Source Sans 3', sans-serif;
-  font-size: 0.95rem;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.875rem;
   color: rgba(255, 255, 255, 0.7);
   text-decoration: none;
   transition: color 0.2s ease;
@@ -131,29 +129,6 @@
 
 .linksList a:hover {
   color: #ffffff;
-}
-
-.contactList {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
-
-.contactList li {
-  margin-bottom: 14px;
-}
-
-.contactList a,
-.contactList span {
-  font-family: 'Source Sans 3', sans-serif;
-  font-size: 0.95rem;
-  color: rgba(255, 255, 255, 0.7);
-  text-decoration: none;
-  transition: color 0.2s ease;
-}
-
-.contactList a:hover {
-  color: #c9a227;
 }
 
 /* Bottom Bar */
@@ -166,10 +141,23 @@
 }
 
 .copyright p {
-  font-family: 'Source Sans 3', sans-serif;
-  font-size: 0.9rem;
-  color: rgba(255, 255, 255, 0.5);
+  font-family: 'Inter', sans-serif;
+  font-size: 0.875rem;
+  color: rgba(255, 255, 255, 0.6);
   margin: 0;
+}
+
+.affiliation {
+  margin-top: 8px !important;
+}
+
+.affiliation a {
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: underline;
+}
+
+.affiliation a:hover {
+  color: #ffffff;
 }
 
 .bottomLinks {
@@ -178,15 +166,15 @@
 }
 
 .bottomLinks a {
-  font-family: 'Source Sans 3', sans-serif;
-  font-size: 0.9rem;
-  color: rgba(255, 255, 255, 0.5);
+  font-family: 'Inter', sans-serif;
+  font-size: 0.875rem;
+  color: rgba(255, 255, 255, 0.6);
   text-decoration: none;
   transition: color 0.2s ease;
 }
 
 .bottomLinks a:hover {
-  color: rgba(255, 255, 255, 0.8);
+  color: #ffffff;
 }
 
 @media (max-width: 1024px) {
@@ -205,7 +193,7 @@
   }
 
   .brandDescription {
-    max-width: 400px;
+    max-width: 480px;
   }
 }
 
@@ -236,5 +224,7 @@
 
   .bottomLinks {
     gap: 24px;
+    flex-wrap: wrap;
+    justify-content: center;
   }
 }

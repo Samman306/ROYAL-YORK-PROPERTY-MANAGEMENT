@@ -1,18 +1,61 @@
+/* Header - RYPM Corporate Style */
+
 .header {
   position: fixed;
   top: 0;
   left: 0;
   right: 0;
   z-index: 1000;
-  padding: 24px 0;
   transition: all 0.3s ease;
 }
 
-.header.scrolled {
-  background-color: rgba(15, 25, 35, 0.98);
+/* Top Bar */
+.topBar {
+  background-color: #112c4a;
+  color: #ffffff;
+  padding: 8px 0;
+  font-size: 0.813rem;
+}
+
+.topBarContent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.topBarText {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.topBarPhone {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.topBarPhone:hover {
+  opacity: 0.8;
+}
+
+.topBarPhone svg {
+  flex-shrink: 0;
+}
+
+/* Main Header */
+.mainHeader {
+  background-color: #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
   padding: 16px 0;
-  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
-  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+}
+
+.scrolled .mainHeader {
+  padding: 12px 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 }
 
 .container {
@@ -24,113 +67,117 @@
   justify-content: space-between;
 }
 
+/* Logo */
 .logo {
   display: flex;
   align-items: center;
   gap: 12px;
-  cursor: pointer;
   text-decoration: none;
 }
 
 .logoIcon {
-  width: 48px;
-  height: 48px;
-  background: linear-gradient(135deg, #c9a227, #d4b44a);
-  color: #0f1923;
-  font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: 1.25rem;
-  font-weight: 700;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  letter-spacing: -0.02em;
+  flex-shrink: 0;
+}
+
+.logoIcon svg {
+  display: block;
+  width: 40px;
+  height: 40px;
 }
 
 .logoText {
   display: flex;
   flex-direction: column;
-  line-height: 1.1;
 }
 
-.logoName {
-  font-family: 'Cormorant Garamond', Georgia, serif;
+.logoCompany {
+  font-family: 'Plus Jakarta Sans', sans-serif;
   font-size: 1.125rem;
-  font-weight: 600;
-  color: #ffffff;
-  letter-spacing: 0.02em;
+  font-weight: 700;
+  color: #044d8c;
+  line-height: 1.2;
 }
 
 .logoFoundation {
-  font-family: 'Source Sans 3', sans-serif;
-  font-size: 0.7rem;
-  font-weight: 600;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  color: #c9a227;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #6b7280;
+  line-height: 1.3;
 }
 
+/* Navigation */
 .nav {
   display: flex;
   align-items: center;
-  gap: 32px;
+  gap: 8px;
 }
 
 .navLink {
-  background: none;
-  border: none;
-  color: rgba(255, 255, 255, 0.85);
-  font-family: 'Source Sans 3', sans-serif;
-  font-size: 0.95rem;
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 16px;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.875rem;
   font-weight: 500;
-  cursor: pointer;
-  transition: color 0.2s ease;
-  padding: 0;
+  color: #374151;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: all 0.2s ease;
 }
 
 .navLink:hover {
-  color: #c9a227;
+  color: #044d8c;
+  background-color: rgba(4, 77, 140, 0.05);
 }
 
 .navCta {
-  padding: 12px 24px;
-  background-color: #c9a227;
-  color: #0f1923;
-  font-family: 'Source Sans 3', sans-serif;
-  font-size: 0.85rem;
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 20px;
+  margin-left: 8px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.875rem;
   font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  color: #ffffff;
+  background-color: #044d8c;
+  border-radius: 8px;
   text-decoration: none;
-  transition: all 0.3s ease;
+  transition: all 0.2s ease;
 }
 
 .navCta:hover {
-  background-color: #d4b44a;
-  transform: translateY(-2px);
+  background-color: #033a6a;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(4, 77, 140, 0.3);
 }
 
+/* Mobile Toggle */
 .mobileToggle {
   display: none;
   flex-direction: column;
-  justify-content: space-between;
-  width: 28px;
-  height: 20px;
-  background: none;
+  justify-content: center;
+  align-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  background: transparent;
   border: none;
   cursor: pointer;
-  padding: 0;
+  gap: 5px;
 }
 
 .mobileToggle span {
   display: block;
-  width: 100%;
+  width: 24px;
   height: 2px;
-  background-color: #ffffff;
+  background-color: #374151;
+  border-radius: 2px;
   transition: all 0.3s ease;
 }
 
 .mobileToggle.active span:nth-child(1) {
-  transform: rotate(45deg) translate(6px, 6px);
+  transform: translateY(7px) rotate(45deg);
 }
 
 .mobileToggle.active span:nth-child(2) {
@@ -138,22 +185,51 @@
 }
 
 .mobileToggle.active span:nth-child(3) {
-  transform: rotate(-45deg) translate(6px, -6px);
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .nav {
+    gap: 4px;
+  }
+
+  .navLink {
+    padding: 8px 12px;
+    font-size: 0.813rem;
+  }
+
+  .navCta {
+    padding: 8px 16px;
+    font-size: 0.813rem;
+  }
 }
 
 @media (max-width: 900px) {
+  .topBarText {
+    display: none;
+  }
+
+  .topBarContent {
+    justify-content: flex-end;
+  }
+
+  .mobileToggle {
+    display: flex;
+  }
+
   .nav {
     position: fixed;
     top: 0;
     right: -100%;
-    width: 100%;
-    max-width: 400px;
+    width: 300px;
     height: 100vh;
-    background-color: #0f1923;
     flex-direction: column;
-    justify-content: center;
-    gap: 40px;
-    padding: 40px;
+    align-items: stretch;
+    gap: 0;
+    padding: 80px 24px 24px;
+    background-color: #ffffff;
+    box-shadow: -4px 0 20px rgba(0, 0, 0, 0.1);
     transition: right 0.3s ease;
   }
 
@@ -162,22 +238,43 @@
   }
 
   .navLink {
-    font-size: 1.25rem;
+    padding: 16px;
+    border-bottom: 1px solid #e5e7eb;
+    border-radius: 0;
+    font-size: 1rem;
   }
 
-  .mobileToggle {
-    display: flex;
-    z-index: 1001;
+  .navLink:hover {
+    background-color: #f9fafb;
+  }
+
+  .navCta {
+    margin: 16px 0 0 0;
+    padding: 14px 20px;
+    justify-content: center;
+    font-size: 0.938rem;
   }
 }
 
 @media (max-width: 480px) {
-  .logoText {
-    display: none;
+  .mainHeader {
+    padding: 12px 0;
   }
 
-  .logoIcon {
-    width: 44px;
-    height: 44px;
+  .logoIcon svg {
+    width: 36px;
+    height: 36px;
+  }
+
+  .logoCompany {
+    font-size: 1rem;
+  }
+
+  .logoFoundation {
+    font-size: 0.688rem;
+  }
+
+  .container {
+    padding: 0 16px;
   }
 }
