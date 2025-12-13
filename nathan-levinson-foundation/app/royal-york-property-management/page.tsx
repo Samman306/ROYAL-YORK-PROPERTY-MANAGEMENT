@@ -216,10 +216,10 @@ export default function RoyalYorkPage() {
       {/* Markets Served Section */}
       <section className={styles.marketsSection}>
         <div className={styles.container}>
-          <h2 className={styles.sectionTitle}>Markets We Serve</h2>
+          <h2 className={styles.sectionTitle}>Areas We Serve</h2>
           <div className={styles.goldLine}></div>
           <p className={styles.marketsIntro}>
-            Royal York Property Management operates in major markets across North America, Europe, and beyond.
+            Royal York Property Management operates across North America and Europe with 40+ locations.
             Our local expertise combined with global resources ensures exceptional service wherever your
             properties are located.
           </p>
@@ -227,35 +227,43 @@ export default function RoyalYorkPage() {
             <div className={styles.marketRegion}>
               <h3>Canada</h3>
               <ul>
-                <li>Toronto, Ontario</li>
+                <li><strong>Toronto, Ontario</strong> <span className={styles.hqBadge}>North American HQ</span><br /><span className={styles.address}>311 Bowes Road, Suite B4, Vaughan</span></li>
                 <li>Vancouver, British Columbia</li>
                 <li>Calgary, Alberta</li>
                 <li>Ottawa, Ontario</li>
                 <li>Montreal, Quebec</li>
                 <li>Edmonton, Alberta</li>
               </ul>
+              <p className={styles.locationCount}>40+ locations across North America</p>
             </div>
             <div className={styles.marketRegion}>
               <h3>United States</h3>
               <ul>
-                <li>New York</li>
-                <li>Los Angeles</li>
-                <li>Miami</li>
-                <li>Chicago</li>
-                <li>Houston</li>
-                <li>Phoenix</li>
+                <li><strong>Fort Lauderdale, Florida</strong> <span className={styles.hqBadge}>US Headquarters</span></li>
+                <li>Miami, Florida</li>
+                <li>Orlando, Florida</li>
+                <li>Tampa, Florida</li>
               </ul>
             </div>
             <div className={styles.marketRegion}>
-              <h3>International</h3>
+              <h3>International <span className={styles.countryCount}>(7 Countries)</span></h3>
               <ul>
-                <li>United Kingdom</li>
+                <li>Canada</li>
+                <li>United States</li>
+                <li><strong>Albania</strong> <span className={styles.hqBadge}>European HQ — Tirana</span></li>
+                <li>Kosovo</li>
                 <li>Germany</li>
-                <li>France</li>
                 <li>Netherlands</li>
-                <li>Spain</li>
-                <li>And more...</li>
+                <li>Poland</li>
               </ul>
+            </div>
+            <div className={styles.marketRegion}>
+              <h3>Planned Expansion</h3>
+              <ul>
+                <li>10 new Canadian offices</li>
+                <li>5 new European offices</li>
+              </ul>
+              <p className={styles.expansionDetails}>Expanding in Germany, Portugal & Netherlands</p>
             </div>
           </div>
         </div>
