@@ -1,29 +1,21 @@
+/* Royal York Property Management Page Styles */
+/* Purpose: Wikipedia-quality authoritative company profile to outrank forum content */
+
 .main {
   padding-top: 80px;
 }
 
 /* Hero */
 .hero {
-  position: relative;
-  min-height: 60vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  padding: 100px 24px 80px;
   background: linear-gradient(135deg, #0f1923 0%, #1a2a3a 100%);
   text-align: center;
+  color: #ffffff;
 }
 
-.heroOverlay {
-  position: absolute;
-  inset: 0;
-  background: url('/images/royal-york-property-management-headquarters-lobby.jpg') center/cover;
-  opacity: 0.15;
-}
-
-.heroContent {
-  position: relative;
-  z-index: 2;
-  max-width: 900px;
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
   padding: 0 24px;
 }
 
@@ -37,207 +29,233 @@
   margin-bottom: 16px;
 }
 
-.heroTitle {
-  font-family: 'Cormorant Garamond', Georgia, serif;
+.hero h1 {
+  font-family: var(--font-serif);
   font-size: clamp(2.5rem, 6vw, 4rem);
   font-weight: 600;
-  color: #ffffff;
-  margin-bottom: 24px;
+  margin-bottom: 16px;
 }
 
 .heroSubtitle {
-  font-size: 1.25rem;
-  color: rgba(255, 255, 255, 0.8);
-  line-height: 1.7;
-}
-
-/* Container */
-.container {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0 24px;
-}
-
-.sectionTitle {
-  font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: clamp(2rem, 4vw, 2.75rem);
-  font-weight: 600;
-  text-align: center;
+  font-size: 1.35rem;
+  color: var(--gold);
   margin-bottom: 24px;
 }
 
-.goldLine {
-  width: 60px;
-  height: 3px;
-  background: linear-gradient(90deg, #c9a227, #d4b44a);
-  margin: 0 auto 48px;
-}
-
-/* Story Section */
-.storySection {
-  padding: 120px 0;
-  background-color: #f8f7f4;
-}
-
-.storyGrid {
-  display: grid;
-  grid-template-columns: 1.3fr 1fr;
-  gap: 80px;
-  align-items: center;
-}
-
-.storyContent h2 {
-  font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: 2.25rem;
-  font-weight: 600;
-  color: #0f1923;
-  margin-bottom: 24px;
-}
-
-.storyContent .goldLine {
-  margin: 0 0 32px 0;
-}
-
-.storyContent p {
-  font-size: 1.1rem;
-  line-height: 1.85;
-  color: #243447;
-  margin-bottom: 20px;
-}
-
-.storyContent strong {
-  color: #0f1923;
-}
-
-.storyImage img {
-  width: 100%;
-  height: auto;
-  display: block;
-}
-
-/* Stats Section */
-.statsSection {
-  padding: 80px 0;
-  background: linear-gradient(135deg, #0f1923 0%, #1a2a3a 100%);
-}
-
-.statsGrid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
+.heroMeta {
+  display: flex;
+  justify-content: center;
   gap: 40px;
-}
-
-.statCard {
-  text-align: center;
-  padding: 30px;
-  border: 1px solid rgba(201, 162, 39, 0.2);
-}
-
-.statNumber {
-  display: block;
-  font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: 3rem;
-  font-weight: 700;
-  color: #c9a227;
-  line-height: 1;
-  margin-bottom: 12px;
-}
-
-.statLabel {
+  flex-wrap: wrap;
   font-size: 0.95rem;
-  font-weight: 500;
-  color: rgba(255, 255, 255, 0.8);
+  opacity: 0.9;
 }
 
-/* Founder Section */
-.founderSection {
-  padding: 120px 0;
-  background-color: #ffffff;
+/* Quick Facts */
+.quickFacts {
+  padding: 60px 0;
+  background-color: var(--gold);
 }
 
-.founderGrid {
+.factsGrid {
   display: grid;
-  grid-template-columns: 1fr 1.2fr;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 20px;
+}
+
+.factCard {
+  text-align: center;
+  padding: 24px 16px;
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.factNumber {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--navy-dark);
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+.factLabel {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--navy-dark);
+}
+
+/* Description */
+.description {
+  padding: 100px 0;
+  background-color: var(--off-white);
+}
+
+.descriptionContent {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.descriptionContent h2 {
+  font-size: clamp(2rem, 4vw, 2.5rem);
+  color: var(--navy-dark);
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.descriptionContent p {
+  font-size: 1.15rem;
+  line-height: 1.9;
+  color: #333;
+  margin-bottom: 24px;
+}
+
+/* Section Header */
+.sectionHeader {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.sectionHeader h2 {
+  margin-bottom: 16px;
+}
+
+/* History Timeline */
+.history {
+  padding: 120px 0;
+  background: linear-gradient(180deg, #1a2a3a 0%, #0f1923 100%);
+  color: #ffffff;
+}
+
+.timeline {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.timelineItem {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 40px;
+  margin-bottom: 48px;
+  padding-bottom: 48px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.timelineItem:last-child {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.timelineYear {
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--gold);
+  line-height: 1;
+}
+
+.timelineContent h3 {
+  font-size: 1.35rem;
+  margin-bottom: 12px;
+  color: #ffffff;
+}
+
+.timelineContent p {
+  line-height: 1.8;
+  opacity: 0.9;
+}
+
+/* Leadership */
+.leadership {
+  padding: 120px 0;
+  background-color: var(--off-white);
+}
+
+.leadershipGrid {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
   gap: 80px;
   align-items: center;
 }
 
-.founderImage {
+.leadershipImage {
   position: relative;
-  max-width: 400px;
 }
 
-.founderImage .goldBorder {
+.leadershipImage::before {
+  content: '';
   position: absolute;
   top: -20px;
   left: -20px;
   right: 20px;
   bottom: 20px;
-  border: 3px solid #c9a227;
-  z-index: 1;
+  border: 3px solid var(--gold);
+  z-index: 0;
 }
 
-.founderImage img {
+.leadershipImage img {
   position: relative;
-  z-index: 2;
+  z-index: 1;
   width: 100%;
   height: auto;
   display: block;
 }
 
-.founderContent h2 {
-  font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: 2.5rem;
-  font-weight: 600;
-  color: #0f1923;
+.leadershipContent h2 {
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  color: var(--navy-dark);
   margin-bottom: 8px;
 }
 
-.founderContent .goldLine {
-  margin: 0 0 16px 0;
-}
-
-.founderTitle {
-  font-size: 1rem;
-  font-weight: 600;
-  color: #c9a227;
-  margin-bottom: 24px !important;
-}
-
-.founderContent p {
+.leadershipTitle {
   font-size: 1.1rem;
-  line-height: 1.85;
-  color: #243447;
+  font-weight: 600;
+  color: var(--gold-dark);
+  margin-bottom: 24px;
+}
+
+.leadershipContent p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #444;
   margin-bottom: 20px;
 }
 
-.learnMore {
-  display: inline-block;
-  margin-top: 16px;
-  font-size: 0.95rem;
-  font-weight: 600;
-  color: #c9a227;
-  text-decoration: none;
-  transition: color 0.2s ease;
-}
-
-.learnMore:hover {
-  color: #d4b44a;
-}
-
-/* Services Section */
-.servicesSection {
+/* Operations */
+.operations {
   padding: 120px 0;
-  background-color: #f8f7f4;
+  background-color: #ffffff;
 }
 
-.servicesIntro {
-  text-align: center;
-  font-size: 1.15rem;
-  color: #243447;
-  max-width: 700px;
-  margin: -24px auto 60px;
+.operationsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.operationsCard {
+  padding: 40px;
+  background-color: var(--off-white);
+  border-left: 4px solid var(--gold);
+}
+
+.operationsCard h3 {
+  font-size: 1.5rem;
+  margin-bottom: 16px;
+  color: var(--navy-dark);
+}
+
+.operationsCard p {
   line-height: 1.7;
+  color: #444;
+}
+
+/* Services */
+.services {
+  padding: 120px 0;
+  background: linear-gradient(180deg, #0f1923 0%, #1a2a3a 100%);
+  color: #ffffff;
 }
 
 .servicesGrid {
@@ -247,205 +265,261 @@
 }
 
 .serviceCard {
-  background-color: #ffffff;
-  padding: 40px 30px;
-  border-bottom: 3px solid #c9a227;
+  padding: 40px;
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
   transition: all 0.3s ease;
 }
 
 .serviceCard:hover {
   transform: translateY(-5px);
-  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+  border-color: var(--gold);
+  background-color: rgba(255, 255, 255, 0.08);
 }
 
 .serviceCard h3 {
-  font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: 1.5rem;
-  font-weight: 600;
-  color: #0f1923;
+  font-size: 1.35rem;
+  color: var(--gold);
   margin-bottom: 16px;
 }
 
 .serviceCard p {
-  font-size: 1rem;
   line-height: 1.7;
-  color: #243447;
+  opacity: 0.9;
 }
 
-/* Team Section */
-.teamSection {
-  padding: 120px 0;
-  background: linear-gradient(180deg, #1a2a3a 0%, #0f1923 100%);
-  color: #ffffff;
-}
-
-.teamSection .sectionTitle {
-  color: #ffffff;
-}
-
-.teamImages {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 30px;
-  margin-bottom: 40px;
-}
-
-.teamImage img {
-  width: 100%;
-  height: 300px;
-  object-fit: cover;
-}
-
-.teamDescription {
-  text-align: center;
-  font-size: 1.15rem;
-  color: rgba(255, 255, 255, 0.8);
-  max-width: 800px;
-  margin: 0 auto;
-  line-height: 1.7;
-}
-
-/* Foundation Section */
-.foundationSection {
+/* Headquarters */
+.headquarters {
   padding: 100px 0;
-  background-color: #c9a227;
+  background-color: var(--off-white);
+}
+
+.headquartersContent {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.addressCard {
+  background-color: #ffffff;
+  padding: 50px;
+  text-align: center;
+  border: 1px solid #e5e5e5;
+}
+
+.addressCard h3 {
+  font-size: 1.5rem;
+  color: var(--navy-dark);
+  margin-bottom: 20px;
+}
+
+.addressCard address {
+  font-style: normal;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #444;
+  margin-bottom: 20px;
+}
+
+.phone,
+.website {
+  margin-bottom: 8px;
+  color: #444;
+}
+
+.phone a,
+.website a {
+  color: var(--gold-dark);
+  text-decoration: underline;
+}
+
+.phone a:hover,
+.website a:hover {
+  color: var(--gold);
+}
+
+/* Foundation */
+.foundation {
+  padding: 100px 0;
+  background-color: var(--gold);
+  color: var(--navy-dark);
+}
+
+.foundation .overline {
+  color: var(--navy-dark);
+  opacity: 0.7;
 }
 
 .foundationContent {
-  text-align: center;
   max-width: 800px;
   margin: 0 auto;
+  text-align: center;
 }
 
 .foundationContent h2 {
-  font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: 2.25rem;
-  font-weight: 600;
-  color: #0f1923;
+  font-size: clamp(2rem, 4vw, 2.5rem);
   margin-bottom: 24px;
 }
 
 .foundationContent p {
   font-size: 1.15rem;
-  color: rgba(15, 25, 35, 0.85);
-  line-height: 1.7;
-  margin-bottom: 40px;
+  line-height: 1.8;
+  margin-bottom: 20px;
 }
 
-.foundationCtas {
+.foundationLinks {
   display: flex;
+  gap: 16px;
+  justify-content: center;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+/* Official Links */
+.officialLinks {
+  padding: 100px 0;
+  background-color: #ffffff;
+}
+
+.linksGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
   gap: 20px;
+}
+
+.linkCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 32px;
+  background-color: var(--off-white);
+  text-decoration: none;
+  transition: all 0.3s ease;
+  border: 1px solid #e5e5e5;
+}
+
+.linkCard:hover {
+  transform: translateY(-3px);
+  border-color: var(--gold);
+  background-color: #ffffff;
+}
+
+.linkLabel {
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--gold-dark);
+  margin-bottom: 8px;
+}
+
+.linkUrl {
+  font-size: 1rem;
+  color: var(--navy-dark);
+}
+
+/* CTA */
+.cta {
+  padding: 100px 0;
+  background: linear-gradient(135deg, #0f1923 0%, #1a2a3a 100%);
+  color: #ffffff;
+  text-align: center;
+}
+
+.cta h2 {
+  font-size: clamp(2rem, 4vw, 2.5rem);
+  margin-bottom: 20px;
+}
+
+.cta p {
+  max-width: 600px;
+  margin: 0 auto 40px;
+  opacity: 0.9;
+}
+
+.ctaButtons {
+  display: flex;
+  gap: 16px;
   justify-content: center;
   flex-wrap: wrap;
 }
 
-.ctaPrimary,
-.ctaSecondary {
-  display: inline-block;
-  padding: 16px 36px;
-  font-size: 0.95rem;
-  font-weight: 600;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-  text-decoration: none;
-  transition: all 0.3s ease;
-}
-
-.ctaPrimary {
-  background-color: #0f1923;
-  color: #ffffff;
-}
-
-.ctaPrimary:hover {
-  background-color: #1a2a3a;
-}
-
-.ctaSecondary {
-  background-color: transparent;
-  color: #0f1923;
-  border: 2px solid #0f1923;
-}
-
-.ctaSecondary:hover {
-  background-color: #0f1923;
-  color: #ffffff;
-}
-
-/* Contact Section */
-.contactSection {
-  padding: 80px 0;
-  background-color: #0f1923;
-  text-align: center;
-}
-
-.contactSection h2 {
-  font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: 2rem;
-  font-weight: 600;
-  color: #ffffff;
-  margin-bottom: 12px;
-}
-
-.contactSection p {
-  font-size: 1rem;
-  color: rgba(255, 255, 255, 0.7);
-  margin-bottom: 32px;
-}
-
-.websiteLink {
-  display: inline-block;
-  padding: 16px 40px;
-  background-color: #c9a227;
-  color: #0f1923;
-  font-size: 0.95rem;
-  font-weight: 600;
-  letter-spacing: 0.05em;
-  text-decoration: none;
-  transition: all 0.3s ease;
-}
-
-.websiteLink:hover {
-  background-color: #d4b44a;
-}
-
 /* Responsive */
 @media (max-width: 1024px) {
-  .storyGrid,
-  .founderGrid {
+  .factsGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .leadershipGrid {
     gap: 60px;
   }
 
-  .statsGrid {
-    grid-template-columns: repeat(2, 1fr);
+  .operationsGrid {
+    grid-template-columns: 1fr;
   }
 
   .servicesGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .linksGrid {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 
 @media (max-width: 768px) {
-  .storyGrid,
-  .founderGrid {
-    grid-template-columns: 1fr;
-    gap: 48px;
+  .heroMeta {
+    flex-direction: column;
+    gap: 12px;
   }
 
-  .founderImage {
+  .factsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .timelineItem {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .leadershipGrid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .leadershipImage {
     max-width: 350px;
     margin: 0 auto;
-  }
-
-  .statsGrid {
-    grid-template-columns: 1fr;
-    gap: 20px;
   }
 
   .servicesGrid {
     grid-template-columns: 1fr;
   }
 
-  .teamImages {
+  .linksGrid {
     grid-template-columns: 1fr;
+  }
+
+  .foundationLinks {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .ctaButtons {
+    flex-direction: column;
+  }
+
+  .description,
+  .history,
+  .leadership,
+  .operations,
+  .services,
+  .headquarters,
+  .foundation,
+  .officialLinks {
+    padding: 80px 0;
+  }
+
+  .cta {
+    padding: 60px 0;
   }
 }

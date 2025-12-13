@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useEffect } from 'react';
+import Link from 'next/link';
 import styles from './Header.module.css';
 
 export default function Header() {
@@ -16,53 +17,50 @@ export default function Header() {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  const scrollToSection = (sectionId: string) => {
-    const element = document.getElementById(sectionId);
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
-    }
+  const closeMobileMenu = () => {
     setIsMobileMenuOpen(false);
   };
 
   return (
     <header className={`${styles.header} ${isScrolled ? styles.scrolled : ''}`}>
       <div className={styles.container}>
-        <a href="#" className={styles.logo} onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
-          <span className={styles.logoIcon}>NL</span>
+        <Link href="/" className={styles.logo}>
+          <span className={styles.logoIcon}>RY</span>
           <span className={styles.logoText}>
-            <span className={styles.logoName}>Nathan Levinson</span>
+            <span className={styles.logoName}>Royal York</span>
             <span className={styles.logoFoundation}>Foundation</span>
           </span>
-        </a>
+        </Link>
 
         <nav className={`${styles.nav} ${isMobileMenuOpen ? styles.navOpen : ''}`}>
-          <button
-            className={styles.navLink}
-            onClick={() => scrollToSection('about')}
-          >
-            About
-          </button>
-          <button
-            className={styles.navLink}
-            onClick={() => scrollToSection('pillars')}
-          >
-            Our Mission
-          </button>
-          <button
-            className={styles.navLink}
-            onClick={() => scrollToSection('programs')}
-          >
-            Programs
-          </button>
-          <button
-            className={styles.navLink}
-            onClick={() => scrollToSection('impact')}
-          >
-            Impact
-          </button>
-          <a href="#apply" className={styles.navCta}>
-            Apply Now
-          </a>
+          <div className={styles.navGroup}>
+            <Link href="/about" className={styles.navLink} onClick={closeMobileMenu}>
+              About
+            </Link>
+            <Link href="/mission-and-impact" className={styles.navLink} onClick={closeMobileMenu}>
+              Mission & Impact
+            </Link>
+            <Link href="/scholarships-and-education" className={styles.navLink} onClick={closeMobileMenu}>
+              Scholarships
+            </Link>
+            <Link href="/careers-training-and-mentorship" className={styles.navLink} onClick={closeMobileMenu}>
+              Careers
+            </Link>
+            <Link href="/community-initiatives" className={styles.navLink} onClick={closeMobileMenu}>
+              Community
+            </Link>
+          </div>
+          <div className={styles.navGroup}>
+            <Link href="/royal-york-property-management" className={styles.navLink} onClick={closeMobileMenu}>
+              About RYPM
+            </Link>
+            <Link href="/faqs" className={styles.navLink} onClick={closeMobileMenu}>
+              FAQs
+            </Link>
+            <Link href="/contact" className={styles.navCta} onClick={closeMobileMenu}>
+              Get Involved
+            </Link>
+          </div>
         </nav>
 
         <button
