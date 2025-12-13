@@ -1,5 +1,7 @@
+/* Nathan Levinson Page - RYPM Corporate Blue Theme */
+
 .main {
-  padding-top: 80px;
+  padding-top: 105px;
 }
 
 /* Hero */
@@ -9,7 +11,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(135deg, #0f1923 0%, #1a2a3a 100%);
+  background: linear-gradient(135deg, #044d8c 0%, #112c4a 100%);
   text-align: center;
 }
 
@@ -28,26 +30,31 @@
 }
 
 .overline {
-  display: block;
-  font-size: 0.85rem;
+  display: inline-block;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.813rem;
   font-weight: 600;
-  letter-spacing: 0.15em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: #c9a227;
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.15);
+  padding: 8px 20px;
+  border-radius: 24px;
   margin-bottom: 16px;
 }
 
 .heroTitle {
-  font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: clamp(3rem, 7vw, 5rem);
-  font-weight: 600;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  font-weight: 800;
   color: #ffffff;
   margin-bottom: 24px;
 }
 
 .heroSubtitle {
+  font-family: 'Inter', sans-serif;
   font-size: 1.25rem;
-  color: rgba(255, 255, 255, 0.8);
+  color: rgba(255, 255, 255, 0.9);
   line-height: 1.7;
 }
 
@@ -60,24 +67,26 @@
 
 /* Section Title */
 .sectionTitle {
-  font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: clamp(2rem, 4vw, 2.75rem);
-  font-weight: 600;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: clamp(2rem, 4vw, 2.5rem);
+  font-weight: 700;
   text-align: center;
   margin-bottom: 24px;
+  color: #111827;
 }
 
 .goldLine {
   width: 60px;
   height: 3px;
-  background: linear-gradient(90deg, #c9a227, #d4b44a);
+  background: linear-gradient(90deg, #044d8c, #112c4a);
   margin: 0 auto 48px;
+  border-radius: 2px;
 }
 
 /* Bio Section */
 .bioSection {
-  padding: 120px 0;
-  background-color: #f8f7f4;
+  padding: 100px 0;
+  background-color: #ffffff;
 }
 
 .bioGrid {
@@ -90,16 +99,13 @@
 .bioImage {
   position: relative;
   max-width: 450px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
 }
 
 .bioImage .goldBorder {
-  position: absolute;
-  top: -20px;
-  left: -20px;
-  right: 20px;
-  bottom: 20px;
-  border: 3px solid #c9a227;
-  z-index: 1;
+  display: none;
 }
 
 .bioImage img {
@@ -111,11 +117,11 @@
 }
 
 .bioContent h2 {
-  font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: 2.25rem;
-  font-weight: 600;
-  color: #0f1923;
-  margin-bottom: 24px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: clamp(2rem, 4vw, 2.5rem);
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 8px;
 }
 
 .bioContent .goldLine {
@@ -123,20 +129,21 @@
 }
 
 .bioContent p {
-  font-size: 1.1rem;
-  line-height: 1.85;
-  color: #243447;
+  font-family: 'Inter', sans-serif;
+  font-size: 1.063rem;
+  line-height: 1.8;
+  color: #4b5563;
   margin-bottom: 20px;
 }
 
 .bioContent p strong {
-  color: #0f1923;
+  color: #111827;
 }
 
 /* Achievements Section */
 .achievementsSection {
-  padding: 120px 0;
-  background: linear-gradient(180deg, #0f1923 0%, #1a2a3a 100%);
+  padding: 100px 0;
+  background-color: #044d8c;
   color: #ffffff;
 }
 
@@ -155,7 +162,7 @@
   gap: 40px;
   margin-bottom: 48px;
   padding-bottom: 48px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
 }
 
 .timelineItem:last-child {
@@ -165,29 +172,31 @@
 }
 
 .year {
-  font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: 2rem;
-  font-weight: 700;
-  color: #c9a227;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: #ffffff;
 }
 
 .timelineContent h3 {
-  font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: 1.5rem;
-  font-weight: 600;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1.35rem;
+  font-weight: 700;
   margin-bottom: 12px;
+  color: #ffffff;
 }
 
 .timelineContent p {
+  font-family: 'Inter', sans-serif;
   font-size: 1rem;
   line-height: 1.7;
-  color: rgba(255, 255, 255, 0.75);
+  color: rgba(255, 255, 255, 0.85);
 }
 
 /* Stats Section */
 .statsSection {
   padding: 80px 0;
-  background-color: #c9a227;
+  background: linear-gradient(135deg, #112c4a 0%, #044d8c 100%);
 }
 
 .statsGrid {
@@ -198,28 +207,32 @@
 
 .statCard {
   text-align: center;
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 32px 24px;
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
 }
 
 .statNumber {
   display: block;
-  font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: 3rem;
-  font-weight: 700;
-  color: #0f1923;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #ffffff;
   line-height: 1;
   margin-bottom: 8px;
 }
 
 .statLabel {
-  font-size: 0.95rem;
-  font-weight: 500;
-  color: rgba(15, 25, 35, 0.8);
+  font-family: 'Inter', sans-serif;
+  font-size: 0.875rem;
+  color: rgba(255, 255, 255, 0.9);
 }
 
 /* Leadership Section */
 .leadershipSection {
-  padding: 120px 0;
-  background-color: #f8f7f4;
+  padding: 100px 0;
+  background-color: #f9fafb;
 }
 
 .leadershipGrid {
@@ -230,10 +243,10 @@
 }
 
 .leadershipContent h2 {
-  font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: 2.25rem;
-  font-weight: 600;
-  color: #0f1923;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: clamp(2rem, 4vw, 2.5rem);
+  font-weight: 700;
+  color: #111827;
   margin-bottom: 24px;
 }
 
@@ -242,32 +255,42 @@
 }
 
 .leadershipContent p {
-  font-size: 1.1rem;
-  line-height: 1.85;
-  color: #243447;
+  font-family: 'Inter', sans-serif;
+  font-size: 1.063rem;
+  line-height: 1.8;
+  color: #4b5563;
   margin-bottom: 20px;
 }
 
 .quote {
   margin-top: 40px;
   padding: 32px;
-  background-color: #0f1923;
-  border-left: 4px solid #c9a227;
+  background-color: #044d8c;
+  border-left: 4px solid #112c4a;
+  border-radius: 0 12px 12px 0;
 }
 
 .quote p {
-  font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: 1.5rem;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1.25rem;
   font-style: italic;
   color: #ffffff;
   margin-bottom: 16px;
+  line-height: 1.6;
 }
 
 .quote cite {
-  font-size: 0.9rem;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.875rem;
   font-weight: 600;
-  color: #c9a227;
+  color: rgba(255, 255, 255, 0.9);
   font-style: normal;
+}
+
+.leadershipImage {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.12);
 }
 
 .leadershipImage img {
@@ -278,8 +301,8 @@
 
 /* Foundation Section */
 .foundationSection {
-  padding: 120px 0;
-  background: linear-gradient(180deg, #1a2a3a 0%, #0f1923 100%);
+  padding: 100px 0;
+  background-color: #044d8c;
   color: #ffffff;
 }
 
@@ -288,9 +311,10 @@
 }
 
 .foundationIntro {
+  font-family: 'Inter', sans-serif;
   text-align: center;
-  font-size: 1.15rem;
-  color: rgba(255, 255, 255, 0.8);
+  font-size: 1.125rem;
+  color: rgba(255, 255, 255, 0.9);
   max-width: 700px;
   margin: 0 auto 60px;
   line-height: 1.7;
@@ -304,16 +328,19 @@
 }
 
 .pillarCard {
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid rgba(201, 162, 39, 0.2);
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.15);
   padding: 40px 30px;
   text-align: center;
+  border-radius: 12px;
   transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
 }
 
 .pillarCard:hover {
   transform: translateY(-8px);
-  border-color: rgba(201, 162, 39, 0.5);
+  border-color: rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.15);
 }
 
 .pillarIcon {
@@ -323,16 +350,18 @@
 }
 
 .pillarCard h3 {
-  font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: 1.5rem;
-  font-weight: 600;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1.35rem;
+  font-weight: 700;
   margin-bottom: 16px;
+  color: #ffffff;
 }
 
 .pillarCard p {
-  font-size: 0.95rem;
-  color: rgba(255, 255, 255, 0.7);
-  line-height: 1.6;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.938rem;
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.7;
 }
 
 .ctaWrapper {
@@ -342,25 +371,26 @@
 .ctaButton {
   display: inline-block;
   padding: 16px 40px;
-  background-color: #c9a227;
-  color: #0f1923;
-  font-size: 0.95rem;
+  background-color: #ffffff;
+  color: #044d8c;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.938rem;
   font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
   text-decoration: none;
+  border-radius: 8px;
   transition: all 0.3s ease;
 }
 
 .ctaButton:hover {
-  background-color: #d4b44a;
+  background-color: #f9fafb;
   transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
 }
 
 /* Gallery Section */
 .gallerySection {
-  padding: 120px 0;
-  background-color: #f8f7f4;
+  padding: 100px 0;
+  background-color: #f9fafb;
 }
 
 .gallery {
@@ -372,6 +402,8 @@
 .galleryItem {
   aspect-ratio: 1;
   overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
 
 .galleryItem img {
@@ -388,7 +420,7 @@
 /* FAQ Section */
 .faqSection {
   padding: 100px 0;
-  background-color: #f8f7f4;
+  background-color: #ffffff;
 }
 
 .faqContent {
@@ -398,16 +430,17 @@
 }
 
 .faqContent h2 {
-  font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: 2.25rem;
-  font-weight: 600;
-  color: #0f1923;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: clamp(2rem, 4vw, 2.5rem);
+  font-weight: 700;
+  color: #111827;
   margin-bottom: 16px;
 }
 
 .faqContent p {
-  font-size: 1.1rem;
-  color: #444;
+  font-family: 'Inter', sans-serif;
+  font-size: 1.063rem;
+  color: #4b5563;
   line-height: 1.7;
   margin-bottom: 32px;
 }
@@ -415,21 +448,23 @@
 /* Contact Section */
 .contactSection {
   padding: 100px 0;
-  background: linear-gradient(135deg, #c9a227 0%, #d4b44a 100%);
+  background: linear-gradient(135deg, #112c4a 0%, #044d8c 100%);
   text-align: center;
+  color: #ffffff;
 }
 
 .contactSection h2 {
-  font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: 2.5rem;
-  font-weight: 600;
-  color: #0f1923;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: clamp(2rem, 4vw, 2.5rem);
+  font-weight: 800;
+  color: #ffffff;
   margin-bottom: 16px;
 }
 
 .contactSection p {
-  font-size: 1.1rem;
-  color: rgba(15, 25, 35, 0.8);
+  font-family: 'Inter', sans-serif;
+  font-size: 1.125rem;
+  color: rgba(255, 255, 255, 0.9);
   margin-bottom: 32px;
 }
 
@@ -444,31 +479,33 @@
 .emailLink {
   display: inline-block;
   padding: 14px 32px;
-  font-size: 0.9rem;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.938rem;
   font-weight: 600;
-  letter-spacing: 0.05em;
   text-decoration: none;
+  border-radius: 8px;
   transition: all 0.3s ease;
 }
 
 .socialLink {
-  background-color: #0f1923;
-  color: #ffffff;
+  background-color: #ffffff;
+  color: #044d8c;
 }
 
 .socialLink:hover {
-  background-color: #1a2a3a;
+  background-color: #f9fafb;
+  transform: translateY(-2px);
 }
 
 .emailLink {
   background-color: transparent;
-  color: #0f1923;
-  border: 2px solid #0f1923;
+  color: #ffffff;
+  border: 2px solid #ffffff;
 }
 
 .emailLink:hover {
-  background-color: #0f1923;
-  color: #ffffff;
+  background-color: #ffffff;
+  color: #044d8c;
 }
 
 /* Responsive */
@@ -493,6 +530,10 @@
 }
 
 @media (max-width: 768px) {
+  .main {
+    padding-top: 90px;
+  }
+
   .bioGrid,
   .leadershipGrid {
     grid-template-columns: 1fr;
@@ -518,7 +559,26 @@
   }
 
   .statsGrid {
-    grid-template-columns: 1fr;
-    gap: 24px;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .gallery {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .bioSection,
+  .achievementsSection,
+  .leadershipSection,
+  .foundationSection,
+  .gallerySection,
+  .faqSection,
+  .contactSection {
+    padding: 80px 0;
+  }
+
+  .contactLinks {
+    flex-direction: column;
+    align-items: center;
   }
 }
