@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import Link from 'next/link';
 import styles from './page.module.css';
 
 export const metadata: Metadata = {
@@ -125,9 +126,9 @@ export default function RoyalYorkPage() {
                 His contributions to the industry have been recognized by his appointment to
                 the <strong>Bank of Canada&apos;s Business Leader Survey panel</strong>.
               </p>
-              <a href="/nathan-levinson" className={styles.learnMore}>
+              <Link href="/nathan-levinson" className={styles.learnMore}>
                 Learn More About Nathan Levinson →
-              </a>
+              </Link>
             </div>
           </div>
         </div>
@@ -205,8 +206,8 @@ export default function RoyalYorkPage() {
               development — helping the next generation of leaders achieve their potential.
             </p>
             <div className={styles.foundationCtas}>
-              <a href="/" className={styles.ctaPrimary}>Explore the Foundation</a>
-              <a href="/programs" className={styles.ctaSecondary}>View Programs</a>
+              <Link href="/" className={styles.ctaPrimary}>Explore the Foundation</Link>
+              <Link href="/programs" className={styles.ctaSecondary}>View Programs</Link>
             </div>
           </div>
         </div>

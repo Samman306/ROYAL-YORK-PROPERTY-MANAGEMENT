@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import styles from './About.module.css';
 
 export default function About() {
@@ -62,6 +63,13 @@ export default function About() {
                 <span className={styles.credentialNumber}>7</span>
                 <span className={styles.credentialLabel}>Countries</span>
               </div>
+            </div>
+
+            <div className={styles.links}>
+              <Link href="/nathan-levinson" className={styles.learnMore}>
+                Read Full Story
+                <span className={styles.arrow}>→</span>
+              </Link>
             </div>
           </div>
         </div>

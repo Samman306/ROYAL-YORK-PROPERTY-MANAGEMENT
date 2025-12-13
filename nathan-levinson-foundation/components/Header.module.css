@@ -91,6 +91,10 @@
   color: #c9a227;
 }
 
+.navLink.active {
+  color: #c9a227;
+}
+
 .navCta {
   padding: 12px 24px;
   background-color: #c9a227;

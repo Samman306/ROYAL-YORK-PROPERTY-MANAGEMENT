@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import styles from './Programs.module.css';
 
 const programs = [
@@ -86,10 +87,10 @@ export default function Programs() {
               </div>
 
               <div className={styles.programFooter}>
-                <a href="#apply" className={styles.programCta}>
+                <Link href="/apply" className={styles.programCta}>
                   {program.cta}
                   <span className={styles.arrow}>→</span>
-                </a>
+                </Link>
               </div>
             </div>
           ))}

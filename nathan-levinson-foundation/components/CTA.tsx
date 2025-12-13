@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import styles from './CTA.module.css';
 
 export default function CTA() {
@@ -11,9 +12,9 @@ export default function CTA() {
             leader with a vision — we want to hear from you.
           </p>
           <div className={styles.buttons}>
-            <a href="mailto:info@nathanlevinsonfoundation.com?subject=Grant Application Inquiry" className={styles.btnPrimary}>
+            <Link href="/apply" className={styles.btnPrimary}>
               Start Your Application
-            </a>
+            </Link>
             <a href="mailto:info@nathanlevinsonfoundation.com?subject=General Inquiry" className={styles.btnSecondary}>
               Contact Us
             </a>

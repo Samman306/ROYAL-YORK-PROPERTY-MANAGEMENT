@@ -1,11 +1,14 @@
 'use client';
 
 import { useState, useEffect } from 'react';
+import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import styles from './Header.module.css';
 
 export default function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const pathname = usePathname();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -16,53 +19,53 @@ export default function Header() {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  const scrollToSection = (sectionId: string) => {
-    const element = document.getElementById(sectionId);
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
-    }
+  const closeMobileMenu = () => {
     setIsMobileMenuOpen(false);
   };
 
   return (
     <header className={`${styles.header} ${isScrolled ? styles.scrolled : ''}`}>
       <div className={styles.container}>
-        <a href="#" className={styles.logo} onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
+        <Link href="/" className={styles.logo}>
           <span className={styles.logoIcon}>NL</span>
           <span className={styles.logoText}>
             <span className={styles.logoName}>Nathan Levinson</span>
             <span className={styles.logoFoundation}>Foundation</span>
           </span>
-        </a>
+        </Link>
 
         <nav className={`${styles.nav} ${isMobileMenuOpen ? styles.navOpen : ''}`}>
-          <button
-            className={styles.navLink}
-            onClick={() => scrollToSection('about')}
+          <Link
+            href="/about"
+            className={`${styles.navLink} ${pathname === '/about' ? styles.active : ''}`}
+            onClick={closeMobileMenu}
           >
             About
-          </button>
-          <button
-            className={styles.navLink}
-            onClick={() => scrollToSection('pillars')}
+          </Link>
+          <Link
+            href="/nathan-levinson"
+            className={`${styles.navLink} ${pathname === '/nathan-levinson' ? styles.active : ''}`}
+            onClick={closeMobileMenu}
           >
-            Our Mission
-          </button>
-          <button
-            className={styles.navLink}
-            onClick={() => scrollToSection('programs')}
+            Nathan Levinson
+          </Link>
+          <Link
+            href="/programs"
+            className={`${styles.navLink} ${pathname === '/programs' ? styles.active : ''}`}
+            onClick={closeMobileMenu}
           >
             Programs
-          </button>
-          <button
-            className={styles.navLink}
-            onClick={() => scrollToSection('impact')}
+          </Link>
+          <Link
+            href="/royal-york-property-management"
+            className={`${styles.navLink} ${pathname === '/royal-york-property-management' ? styles.active : ''}`}
+            onClick={closeMobileMenu}
           >
-            Impact
-          </button>
-          <a href="#apply" className={styles.navCta}>
+            Royal York
+          </Link>
+          <Link href="/apply" className={styles.navCta} onClick={closeMobileMenu}>
             Apply Now
-          </a>
+          </Link>
         </nav>
 
         <button

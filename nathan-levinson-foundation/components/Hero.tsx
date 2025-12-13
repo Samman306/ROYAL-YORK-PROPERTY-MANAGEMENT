@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import styles from './Hero.module.css';
 
 export default function Hero() {
@@ -18,12 +19,12 @@ export default function Hero() {
           to achieve their potential.
         </p>
         <div className={styles.ctas}>
-          <a href="#apply" className={styles.btnPrimary}>
+          <Link href="/apply" className={styles.btnPrimary}>
             Apply for Funding
-          </a>
-          <a href="#about" className={styles.btnSecondary}>
+          </Link>
+          <Link href="/about" className={styles.btnSecondary}>
             Learn Our Story
-          </a>
+          </Link>
         </div>
       </div>
 

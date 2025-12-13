@@ -157,6 +157,39 @@
   letter-spacing: 0.02em;
 }
 
+.links {
+  margin-top: 32px;
+}
+
+.learnMore {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 28px;
+  background-color: #c9a227;
+  color: #0f1923;
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.learnMore:hover {
+  background-color: #d4b44a;
+  transform: translateY(-2px);
+}
+
+.arrow {
+  transition: transform 0.3s ease;
+}
+
+.learnMore:hover .arrow {
+  transform: translateX(4px);
+}
+
 @media (max-width: 1024px) {
   .grid {
     gap: 60px;

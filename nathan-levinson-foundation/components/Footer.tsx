@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import styles from './Footer.module.css';
 
 export default function Footer() {
@@ -9,13 +10,13 @@ export default function Footer() {
         <div className={styles.grid}>
           {/* Brand Column */}
           <div className={styles.brandColumn}>
-            <a href="#" className={styles.logo}>
+            <Link href="/" className={styles.logo}>
               <span className={styles.logoIcon}>NL</span>
               <span className={styles.logoText}>
                 <span className={styles.logoName}>Nathan Levinson</span>
                 <span className={styles.logoFoundation}>Foundation</span>
               </span>
-            </a>
+            </Link>
             <p className={styles.brandDescription}>
               Building tomorrow&apos;s leaders through investment in youth entrepreneurship,
               education, and community development.
@@ -61,10 +62,10 @@ export default function Footer() {
           <div className={styles.linksColumn}>
             <h4 className={styles.columnTitle}>Programs</h4>
             <ul className={styles.linksList}>
-              <li><a href="#founders-grant">Young Founders Grant</a></li>
-              <li><a href="#scholarship">Future Leaders Scholarship</a></li>
-              <li><a href="#community-fund">Community Impact Fund</a></li>
-              <li><a href="#mentorship">Mentorship Network</a></li>
+              <li><Link href="/programs">Young Founders Grant</Link></li>
+              <li><Link href="/programs">Future Leaders Scholarship</Link></li>
+              <li><Link href="/programs">Community Impact Fund</Link></li>
+              <li><Link href="/programs">Mentorship Network</Link></li>
             </ul>
           </div>
 
@@ -72,10 +73,10 @@ export default function Footer() {
           <div className={styles.linksColumn}>
             <h4 className={styles.columnTitle}>Foundation</h4>
             <ul className={styles.linksList}>
-              <li><a href="#about">About Nathan</a></li>
-              <li><a href="#pillars">Our Mission</a></li>
-              <li><a href="#impact">Impact Report</a></li>
-              <li><a href="#apply">Apply Now</a></li>
+              <li><Link href="/nathan-levinson">About Nathan</Link></li>
+              <li><Link href="/about">Our Mission</Link></li>
+              <li><Link href="/royal-york-property-management">Royal York</Link></li>
+              <li><Link href="/apply">Apply Now</Link></li>
             </ul>
           </div>
 
@@ -100,8 +101,8 @@ export default function Footer() {
             <p>&copy; {currentYear} Nathan Levinson Foundation. All rights reserved.</p>
           </div>
           <div className={styles.bottomLinks}>
-            <a href="#privacy">Privacy Policy</a>
-            <a href="#terms">Terms of Use</a>
+            <Link href="/about">About</Link>
+            <Link href="/apply">Contact</Link>
           </div>
         </div>
       </div>

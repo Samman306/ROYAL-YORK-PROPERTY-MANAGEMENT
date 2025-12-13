@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import Link from 'next/link';
 import styles from './page.module.css';
 
 export const metadata: Metadata = {
@@ -205,7 +206,7 @@ export default function NathanLevinsonPage() {
           </div>
 
           <div className={styles.ctaWrapper}>
-            <a href="/programs" className={styles.ctaButton}>Explore Foundation Programs</a>
+            <Link href="/programs" className={styles.ctaButton}>Explore Foundation Programs</Link>
           </div>
         </div>
       </section>
