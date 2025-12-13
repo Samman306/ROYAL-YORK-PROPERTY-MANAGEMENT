@@ -21,20 +21,11 @@ export const metadata: Metadata = {
     title: 'Nathan Levinson Foundation | Building Tomorrow\'s Leaders Today',
     description: 'The Nathan Levinson Foundation invests in youth entrepreneurship, education, and community development — creating pathways for ambitious young people to achieve their potential.',
     siteName: 'Nathan Levinson Foundation',
-    images: [
-      {
-        url: '/images/og-image.jpg',
-        width: 1200,
-        height: 630,
-        alt: 'Nathan Levinson Foundation - Building Tomorrow\'s Leaders Today',
-      },
-    ],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Nathan Levinson Foundation | Building Tomorrow\'s Leaders Today',
     description: 'Investing in youth entrepreneurship, education, and community development.',
-    images: ['/images/og-image.jpg'],
     creator: '@RoyalYorkPM',
   },
   robots: {
