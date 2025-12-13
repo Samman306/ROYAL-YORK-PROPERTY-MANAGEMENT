@@ -1,0 +1,44 @@
+.main { padding-top: 80px; }
+.hero { padding: 100px 24px 80px; background: linear-gradient(135deg, #0f1923 0%, #1a2a3a 100%); text-align: center; color: #ffffff; }
+.container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+.overline { display: block; font-size: 0.85rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); margin-bottom: 16px; }
+.hero h1 { font-size: clamp(2.5rem, 5vw, 3.5rem); margin-bottom: 24px; }
+.heroSubtitle { font-size: 1.25rem; max-width: 700px; margin: 0 auto; opacity: 0.9; line-height: 1.7; }
+.overview { padding: 100px 0; background-color: var(--off-white); }
+.overviewContent { max-width: 700px; margin: 0 auto; text-align: center; }
+.overviewContent h2 { font-size: clamp(2rem, 4vw, 2.5rem); color: var(--navy-dark); margin-bottom: 24px; }
+.overviewContent p { font-size: 1.15rem; line-height: 1.8; color: #444; margin-bottom: 20px; }
+.overviewContent a:not(.btn) { color: var(--gold-dark); text-decoration: underline; }
+.keyFacts { padding: 100px 0; background: linear-gradient(180deg, #1a2a3a 0%, #0f1923 100%); color: #ffffff; }
+.sectionHeader { text-align: center; margin-bottom: 60px; }
+.sectionHeader h2 { margin-bottom: 16px; }
+.factsGrid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 30px; }
+.factCard { background-color: rgba(255, 255, 255, 0.05); padding: 40px; border: 1px solid rgba(255, 255, 255, 0.1); }
+.factCard h3 { font-size: 1.35rem; color: var(--gold); margin-bottom: 16px; }
+.factCard p { line-height: 1.7; opacity: 0.9; }
+.resources { padding: 100px 0; background-color: #ffffff; }
+.resourcesGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px; }
+.resourceCard { padding: 30px; background-color: var(--off-white); text-decoration: none; border: 1px solid transparent; transition: all 0.3s ease; }
+.resourceCard:hover { transform: translateY(-5px); border-color: var(--gold); }
+.resourceCard h3 { font-size: 1.25rem; color: var(--navy-dark); margin-bottom: 12px; }
+.resourceCard p { font-size: 0.95rem; color: #555; line-height: 1.6; }
+.socialLinks { padding: 100px 0; background-color: var(--gold); color: var(--navy-dark); }
+.socialLinks .overline { color: var(--navy-dark); opacity: 0.7; }
+.linksGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.socialCard { display: flex; flex-direction: column; align-items: center; padding: 30px; background-color: rgba(255, 255, 255, 0.3); text-decoration: none; color: var(--navy-dark); transition: all 0.3s ease; }
+.socialCard:hover { background-color: rgba(255, 255, 255, 0.5); transform: translateY(-3px); }
+.socialName { font-size: 0.85rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 8px; }
+.socialHandle { font-size: 1rem; }
+.cta { padding: 100px 0; background: linear-gradient(135deg, #0f1923 0%, #1a2a3a 100%); color: #ffffff; text-align: center; }
+.cta h2 { font-size: clamp(2rem, 4vw, 2.5rem); margin-bottom: 20px; }
+.cta p { max-width: 600px; margin: 0 auto 40px; opacity: 0.9; }
+.ctaButtons { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+@media (max-width: 1024px) { .resourcesGrid { grid-template-columns: repeat(2, 1fr); } .linksGrid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 768px) {
+  .factsGrid { grid-template-columns: 1fr; }
+  .resourcesGrid { grid-template-columns: 1fr; }
+  .linksGrid { grid-template-columns: 1fr; }
+  .overview, .keyFacts, .resources, .socialLinks { padding: 80px 0; }
+  .cta { padding: 60px 0; }
+  .ctaButtons { flex-direction: column; align-items: center; }
+}

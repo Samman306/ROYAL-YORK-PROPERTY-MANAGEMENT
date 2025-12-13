@@ -1,0 +1,39 @@
+.main { padding-top: 80px; }
+.hero { padding: 100px 24px 80px; background: linear-gradient(135deg, #0f1923 0%, #1a2a3a 100%); text-align: center; color: #ffffff; }
+.container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+.overline { display: block; font-size: 0.85rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); margin-bottom: 16px; }
+.hero h1 { font-size: clamp(2.5rem, 5vw, 3.5rem); margin-bottom: 24px; }
+.heroSubtitle { font-size: 1.25rem; max-width: 700px; margin: 0 auto; opacity: 0.9; line-height: 1.7; }
+.mission { padding: 100px 0; background-color: var(--off-white); }
+.missionContent { max-width: 800px; margin: 0 auto; text-align: center; }
+.missionContent h2 { font-size: clamp(2rem, 4vw, 2.5rem); color: var(--navy-dark); margin-bottom: 24px; }
+.missionStatement { font-size: 1.35rem; line-height: 1.8; color: var(--navy-dark); margin-bottom: 24px; font-family: var(--font-serif); }
+.missionContent p { color: #444; line-height: 1.8; }
+.missionContent a { color: var(--gold-dark); text-decoration: underline; }
+.pillars { padding: 120px 0; background: linear-gradient(180deg, #1a2a3a 0%, #0f1923 100%); color: #ffffff; }
+.sectionHeader { text-align: center; margin-bottom: 60px; }
+.sectionHeader h2 { margin-bottom: 16px; }
+.pillarsGrid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 30px; }
+.pillarCard { background-color: rgba(255, 255, 255, 0.05); padding: 40px; border: 1px solid rgba(255, 255, 255, 0.1); transition: all 0.3s ease; }
+.pillarCard:hover { transform: translateY(-5px); border-color: var(--gold); }
+.pillarCard h3 { font-size: 1.5rem; color: var(--gold); margin-bottom: 16px; }
+.pillarCard p { line-height: 1.7; opacity: 0.9; margin-bottom: 20px; }
+.pillarCard a { color: var(--gold); font-weight: 600; text-transform: uppercase; font-size: 0.85rem; }
+.impact { padding: 100px 0; background-color: var(--gold); color: var(--navy-dark); }
+.impact .overline { color: var(--navy-dark); opacity: 0.7; }
+.impactGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px; margin-bottom: 40px; }
+.impactCard { background-color: rgba(255, 255, 255, 0.3); padding: 40px 20px; text-align: center; }
+.impactNumber { display: block; font-family: var(--font-serif); font-size: 2.5rem; font-weight: 700; color: var(--navy-dark); margin-bottom: 8px; }
+.impactLabel { font-size: 0.9rem; font-weight: 500; }
+.impactDescription { text-align: center; max-width: 700px; margin: 0 auto; line-height: 1.8; }
+.cta { padding: 100px 0; background: linear-gradient(135deg, #0f1923 0%, #1a2a3a 100%); color: #ffffff; text-align: center; }
+.cta h2 { font-size: clamp(2rem, 4vw, 2.5rem); margin-bottom: 20px; }
+.cta p { max-width: 600px; margin: 0 auto 40px; opacity: 0.9; }
+.ctaButtons { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+@media (max-width: 768px) {
+  .pillarsGrid { grid-template-columns: 1fr; }
+  .impactGrid { grid-template-columns: repeat(2, 1fr); }
+  .mission, .pillars, .impact { padding: 80px 0; }
+  .cta { padding: 60px 0; }
+  .ctaButtons { flex-direction: column; align-items: center; }
+}

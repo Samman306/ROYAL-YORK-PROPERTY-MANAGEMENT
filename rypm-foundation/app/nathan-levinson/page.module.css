@@ -1,0 +1,524 @@
+.main {
+  padding-top: 80px;
+}
+
+/* Hero */
+.hero {
+  position: relative;
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #0f1923 0%, #1a2a3a 100%);
+  text-align: center;
+}
+
+.heroOverlay {
+  position: absolute;
+  inset: 0;
+  background: url('/images/nathan-levinson-ceo-royal-york-property-management-toronto-skyline.jpg') center/cover;
+  opacity: 0.15;
+}
+
+.heroContent {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  padding: 0 24px;
+}
+
+.overline {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #c9a227;
+  margin-bottom: 16px;
+}
+
+.heroTitle {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(3rem, 7vw, 5rem);
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 24px;
+}
+
+.heroSubtitle {
+  font-size: 1.25rem;
+  color: rgba(255, 255, 255, 0.8);
+  line-height: 1.7;
+}
+
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Section Title */
+.sectionTitle {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.goldLine {
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(90deg, #c9a227, #d4b44a);
+  margin: 0 auto 48px;
+}
+
+/* Bio Section */
+.bioSection {
+  padding: 120px 0;
+  background-color: #f8f7f4;
+}
+
+.bioGrid {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.bioImage {
+  position: relative;
+  max-width: 450px;
+}
+
+.bioImage .goldBorder {
+  position: absolute;
+  top: -20px;
+  left: -20px;
+  right: 20px;
+  bottom: 20px;
+  border: 3px solid #c9a227;
+  z-index: 1;
+}
+
+.bioImage img {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.bioContent h2 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 2.25rem;
+  font-weight: 600;
+  color: #0f1923;
+  margin-bottom: 24px;
+}
+
+.bioContent .goldLine {
+  margin: 0 0 32px 0;
+}
+
+.bioContent p {
+  font-size: 1.1rem;
+  line-height: 1.85;
+  color: #243447;
+  margin-bottom: 20px;
+}
+
+.bioContent p strong {
+  color: #0f1923;
+}
+
+/* Achievements Section */
+.achievementsSection {
+  padding: 120px 0;
+  background: linear-gradient(180deg, #0f1923 0%, #1a2a3a 100%);
+  color: #ffffff;
+}
+
+.achievementsSection .sectionTitle {
+  color: #ffffff;
+}
+
+.timeline {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.timelineItem {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  gap: 40px;
+  margin-bottom: 48px;
+  padding-bottom: 48px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.timelineItem:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.year {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #c9a227;
+}
+
+.timelineContent h3 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.timelineContent p {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+/* Stats Section */
+.statsSection {
+  padding: 80px 0;
+  background-color: #c9a227;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+}
+
+.statCard {
+  text-align: center;
+}
+
+.statNumber {
+  display: block;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 3rem;
+  font-weight: 700;
+  color: #0f1923;
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+.statLabel {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: rgba(15, 25, 35, 0.8);
+}
+
+/* Leadership Section */
+.leadershipSection {
+  padding: 120px 0;
+  background-color: #f8f7f4;
+}
+
+.leadershipGrid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.leadershipContent h2 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 2.25rem;
+  font-weight: 600;
+  color: #0f1923;
+  margin-bottom: 24px;
+}
+
+.leadershipContent .goldLine {
+  margin: 0 0 32px 0;
+}
+
+.leadershipContent p {
+  font-size: 1.1rem;
+  line-height: 1.85;
+  color: #243447;
+  margin-bottom: 20px;
+}
+
+.quote {
+  margin-top: 40px;
+  padding: 32px;
+  background-color: #0f1923;
+  border-left: 4px solid #c9a227;
+}
+
+.quote p {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.5rem;
+  font-style: italic;
+  color: #ffffff;
+  margin-bottom: 16px;
+}
+
+.quote cite {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #c9a227;
+  font-style: normal;
+}
+
+.leadershipImage img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Foundation Section */
+.foundationSection {
+  padding: 120px 0;
+  background: linear-gradient(180deg, #1a2a3a 0%, #0f1923 100%);
+  color: #ffffff;
+}
+
+.foundationSection .sectionTitle {
+  color: #ffffff;
+}
+
+.foundationIntro {
+  text-align: center;
+  font-size: 1.15rem;
+  color: rgba(255, 255, 255, 0.8);
+  max-width: 700px;
+  margin: 0 auto 60px;
+  line-height: 1.7;
+}
+
+.pillarsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-bottom: 60px;
+}
+
+.pillarCard {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(201, 162, 39, 0.2);
+  padding: 40px 30px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.pillarCard:hover {
+  transform: translateY(-8px);
+  border-color: rgba(201, 162, 39, 0.5);
+}
+
+.pillarIcon {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 20px;
+}
+
+.pillarCard h3 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.pillarCard p {
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.6;
+}
+
+.ctaWrapper {
+  text-align: center;
+}
+
+.ctaButton {
+  display: inline-block;
+  padding: 16px 40px;
+  background-color: #c9a227;
+  color: #0f1923;
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.ctaButton:hover {
+  background-color: #d4b44a;
+  transform: translateY(-2px);
+}
+
+/* Gallery Section */
+.gallerySection {
+  padding: 120px 0;
+  background-color: #f8f7f4;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.galleryItem {
+  aspect-ratio: 1;
+  overflow: hidden;
+}
+
+.galleryItem img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.galleryItem:hover img {
+  transform: scale(1.05);
+}
+
+/* FAQ Section */
+.faqSection {
+  padding: 100px 0;
+  background-color: #f8f7f4;
+}
+
+.faqContent {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.faqContent h2 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 2.25rem;
+  font-weight: 600;
+  color: #0f1923;
+  margin-bottom: 16px;
+}
+
+.faqContent p {
+  font-size: 1.1rem;
+  color: #444;
+  line-height: 1.7;
+  margin-bottom: 32px;
+}
+
+/* Contact Section */
+.contactSection {
+  padding: 100px 0;
+  background: linear-gradient(135deg, #c9a227 0%, #d4b44a 100%);
+  text-align: center;
+}
+
+.contactSection h2 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: #0f1923;
+  margin-bottom: 16px;
+}
+
+.contactSection p {
+  font-size: 1.1rem;
+  color: rgba(15, 25, 35, 0.8);
+  margin-bottom: 32px;
+}
+
+.contactLinks {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.socialLink,
+.emailLink {
+  display: inline-block;
+  padding: 14px 32px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.socialLink {
+  background-color: #0f1923;
+  color: #ffffff;
+}
+
+.socialLink:hover {
+  background-color: #1a2a3a;
+}
+
+.emailLink {
+  background-color: transparent;
+  color: #0f1923;
+  border: 2px solid #0f1923;
+}
+
+.emailLink:hover {
+  background-color: #0f1923;
+  color: #ffffff;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .bioGrid,
+  .leadershipGrid {
+    gap: 60px;
+  }
+
+  .statsGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+
+  .pillarsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .bioGrid,
+  .leadershipGrid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .bioImage {
+    max-width: 350px;
+    margin: 0 auto;
+  }
+
+  .leadershipImage {
+    order: -1;
+  }
+
+  .timelineItem {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .pillarsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .statsGrid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}

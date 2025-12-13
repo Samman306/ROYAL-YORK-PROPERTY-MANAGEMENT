@@ -1,0 +1,236 @@
+.programs {
+  padding: 140px 0;
+  background: linear-gradient(180deg, #1a2a3a 0%, #0f1923 100%);
+  position: relative;
+}
+
+.programs::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  opacity: 0.03;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+  pointer-events: none;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+  position: relative;
+  z-index: 1;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.overline {
+  display: block;
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #c9a227;
+  margin-bottom: 16px;
+}
+
+.title {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 600;
+  color: #ffffff;
+  line-height: 1.2;
+  margin-bottom: 24px;
+}
+
+.goldLine {
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(90deg, #c9a227, #d4b44a);
+  margin: 0 auto 24px;
+}
+
+.subtitle {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 1.15rem;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.75);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.programsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.programCard {
+  background: linear-gradient(135deg, rgba(36, 52, 71, 0.5) 0%, rgba(26, 42, 58, 0.7) 100%);
+  border: 1px solid rgba(201, 162, 39, 0.15);
+  display: flex;
+  flex-direction: column;
+  transition: all 0.4s ease;
+  overflow: hidden;
+}
+
+.programCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+  border-color: rgba(201, 162, 39, 0.3);
+}
+
+.programContent {
+  padding: 40px;
+  flex-grow: 1;
+}
+
+.programHeader {
+  margin-bottom: 24px;
+}
+
+.programSubtitle {
+  display: inline-block;
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #c9a227;
+  padding: 6px 12px;
+  background-color: rgba(201, 162, 39, 0.1);
+  margin-bottom: 12px;
+}
+
+.programTitle {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: #ffffff;
+  line-height: 1.2;
+}
+
+.programDescription {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.75);
+  margin-bottom: 28px;
+}
+
+.programFeatures,
+.programEligibility {
+  margin-bottom: 24px;
+}
+
+.programFeatures h4,
+.programEligibility h4 {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.5);
+  margin-bottom: 12px;
+}
+
+.programFeatures ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.programFeatures li {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 0.95rem;
+  color: #ffffff;
+  padding: 8px 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.checkmark {
+  color: #c9a227;
+  font-weight: 600;
+}
+
+.programEligibility ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.programEligibility li {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.7);
+  padding: 4px 0;
+  padding-left: 16px;
+  position: relative;
+}
+
+.programEligibility li::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.programFooter {
+  padding: 24px 40px;
+  background-color: rgba(0, 0, 0, 0.15);
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.programCta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #c9a227;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.programCta:hover {
+  gap: 16px;
+  color: #d4b44a;
+}
+
+.arrow {
+  transition: transform 0.3s ease;
+}
+
+.programCta:hover .arrow {
+  transform: translateX(4px);
+}
+
+@media (max-width: 900px) {
+  .programs {
+    padding: 100px 0;
+  }
+
+  .programsGrid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .programContent {
+    padding: 32px;
+  }
+
+  .programFooter {
+    padding: 20px 32px;
+  }
+}
