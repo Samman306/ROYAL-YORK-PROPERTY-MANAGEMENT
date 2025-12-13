@@ -1,4 +1,6 @@
 import type { Metadata } from 'next';
+import Header from '@/components/Header';
+import Footer from '@/components/Footer';
 import './globals.css';
 
 export const metadata: Metadata = {
@@ -71,7 +73,11 @@ export default function RootLayout({
         <a href="#main-content" className="skip-link">
           Skip to main content
         </a>
-        {children}
+        <Header />
+        <div id="main-content">
+          {children}
+        </div>
+        <Footer />
         <div className="noise-overlay" aria-hidden="true"></div>
       </body>
     </html>
