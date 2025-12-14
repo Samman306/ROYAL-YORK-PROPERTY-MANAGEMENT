@@ -1,10 +1,12 @@
+/* Apply Page - RYPM Corporate Blue Theme */
+
 .main {
-  padding-top: 80px;
+  padding-top: 105px;
 }
 
 .hero {
-  padding: 100px 0 60px;
-  background: linear-gradient(135deg, #0f1923 0%, #1a2a3a 100%);
+  padding: 100px 24px 80px;
+  background: linear-gradient(135deg, #044d8c 0%, #112c4a 100%);
   text-align: center;
   color: #ffffff;
 }
@@ -20,48 +22,57 @@
 }
 
 .overline {
-  display: block;
-  font-size: 0.85rem;
+  display: inline-block;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.813rem;
   font-weight: 600;
-  letter-spacing: 0.15em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: #c9a227;
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.15);
+  padding: 8px 20px;
+  border-radius: 24px;
   margin-bottom: 16px;
 }
 
 .hero h1 {
-  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-family: 'Plus Jakarta Sans', sans-serif;
   font-size: clamp(2.5rem, 5vw, 3.5rem);
-  font-weight: 600;
+  font-weight: 800;
   margin-bottom: 24px;
+  color: #ffffff;
 }
 
 .hero p {
-  font-size: 1.2rem;
-  color: rgba(255, 255, 255, 0.8);
+  font-family: 'Inter', sans-serif;
+  font-size: 1.25rem;
+  color: rgba(255, 255, 255, 0.95);
   line-height: 1.7;
+  max-width: 700px;
+  margin: 0 auto;
 }
 
 /* Programs Section */
 .programsSection {
   padding: 100px 0;
-  background-color: #f8f7f4;
+  background-color: #f9fafb;
 }
 
 .programsSection h2 {
-  font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: 2.5rem;
-  font-weight: 600;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: clamp(2rem, 4vw, 2.5rem);
+  font-weight: 700;
   text-align: center;
-  color: #0f1923;
+  color: #111827;
   margin-bottom: 24px;
 }
 
 .goldLine {
   width: 60px;
-  height: 3px;
-  background: linear-gradient(90deg, #c9a227, #d4b44a);
+  height: 4px;
+  background: linear-gradient(90deg, #044d8c, #0a5fa8);
   margin: 0 auto 60px;
+  border-radius: 2px;
 }
 
 .programsGrid {
@@ -73,13 +84,15 @@
 .programCard {
   background-color: #ffffff;
   padding: 40px;
-  border: 1px solid rgba(0, 0, 0, 0.08);
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
   transition: all 0.3s ease;
 }
 
 .programCard:hover {
   transform: translateY(-5px);
-  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+  border-color: #044d8c;
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.1);
 }
 
 .programIcon {
@@ -89,24 +102,26 @@
 }
 
 .programCard h3 {
-  font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: 1.75rem;
-  font-weight: 600;
-  color: #0f1923;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #044d8c;
   margin-bottom: 8px;
 }
 
 .programAmount {
+  font-family: 'Plus Jakarta Sans', sans-serif;
   font-size: 1.1rem;
-  font-weight: 600;
-  color: #c9a227;
+  font-weight: 700;
+  color: #044d8c;
   margin-bottom: 16px !important;
 }
 
 .programCard p {
+  font-family: 'Inter', sans-serif;
   font-size: 1rem;
   line-height: 1.7;
-  color: #243447;
+  color: #4b5563;
   margin-bottom: 20px;
 }
 
@@ -115,14 +130,15 @@
   padding: 0;
   margin: 0 0 24px 0;
   padding-top: 16px;
-  border-top: 1px solid rgba(0, 0, 0, 0.08);
+  border-top: 1px solid #e5e7eb;
 }
 
 .eligibility li {
-  font-size: 0.9rem;
-  color: #243447;
-  padding: 6px 0;
-  padding-left: 20px;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.938rem;
+  color: #374151;
+  padding: 8px 0;
+  padding-left: 24px;
   position: relative;
 }
 
@@ -130,41 +146,43 @@
   content: '✓';
   position: absolute;
   left: 0;
-  color: #c9a227;
-  font-weight: 600;
+  color: #044d8c;
+  font-weight: 700;
 }
 
 .applyBtn {
   display: inline-block;
   padding: 14px 28px;
-  background-color: #c9a227;
-  color: #0f1923;
-  font-size: 0.9rem;
+  background-color: #044d8c;
+  color: #ffffff;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.938rem;
   font-weight: 600;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
   text-decoration: none;
-  transition: all 0.3s ease;
+  border-radius: 8px;
+  transition: all 0.25s ease;
 }
 
 .applyBtn:hover {
-  background-color: #d4b44a;
+  background-color: #033a6a;
   transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(4, 77, 140, 0.3);
 }
 
 /* Process Section */
 .processSection {
   padding: 100px 0;
-  background: linear-gradient(180deg, #0f1923 0%, #1a2a3a 100%);
+  background: linear-gradient(135deg, #112c4a 0%, #044d8c 100%);
   color: #ffffff;
 }
 
 .processSection h2 {
-  font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: 2.5rem;
-  font-weight: 600;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: clamp(2rem, 4vw, 2.5rem);
+  font-weight: 700;
   text-align: center;
   margin-bottom: 24px;
+  color: #ffffff;
 }
 
 .processSteps {
@@ -186,26 +204,28 @@
   justify-content: center;
   width: 60px;
   height: 60px;
-  background-color: #c9a227;
-  color: #0f1923;
-  font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: 1.75rem;
-  font-weight: 700;
+  background-color: #ffffff;
+  color: #044d8c;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 800;
   border-radius: 50%;
   margin-bottom: 24px;
 }
 
 .step h3 {
-  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-family: 'Plus Jakarta Sans', sans-serif;
   font-size: 1.25rem;
-  font-weight: 600;
+  font-weight: 700;
   margin-bottom: 12px;
+  color: #ffffff;
 }
 
 .step p {
+  font-family: 'Inter', sans-serif;
   font-size: 0.95rem;
-  color: rgba(255, 255, 255, 0.75);
-  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.95);
+  line-height: 1.7;
 }
 
 /* Responsive */
@@ -216,6 +236,17 @@
 
   .processSteps {
     grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .main {
+    padding-top: 90px;
+  }
+
+  .programsSection,
+  .processSection {
+    padding: 80px 0;
   }
 }
 

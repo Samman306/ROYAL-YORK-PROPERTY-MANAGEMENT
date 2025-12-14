@@ -46,7 +46,7 @@ export default function ApplyPage() {
                 <li>Original business concept</li>
                 <li>Canadian resident or citizen</li>
               </ul>
-              <a href="mailto:grants@nathanlevinsonfoundation.com?subject=Young Founders Grant Application" className={styles.applyBtn}>
+              <a href="mailto:grants@royalyorkpm.com?subject=Young Founders Grant Application" className={styles.applyBtn}>
                 Apply Now
               </a>
             </div>
@@ -61,7 +61,7 @@ export default function ApplyPage() {
                 <li>Minimum 3.5 GPA</li>
                 <li>Demonstrated leadership</li>
               </ul>
-              <a href="mailto:scholarships@nathanlevinsonfoundation.com?subject=Future Leaders Scholarship Application" className={styles.applyBtn}>
+              <a href="mailto:scholarships@royalyorkpm.com?subject=Future Leaders Scholarship Application" className={styles.applyBtn}>
                 Apply Now
               </a>
             </div>
@@ -76,7 +76,7 @@ export default function ApplyPage() {
                 <li>Clear community benefit</li>
                 <li>Sustainable project plan</li>
               </ul>
-              <a href="mailto:community@nathanlevinsonfoundation.com?subject=Community Impact Fund Application" className={styles.applyBtn}>
+              <a href="mailto:community@royalyorkpm.com?subject=Community Impact Fund Application" className={styles.applyBtn}>
                 Apply Now
               </a>
             </div>
@@ -91,7 +91,7 @@ export default function ApplyPage() {
                 <li>Demonstrated ambition</li>
                 <li>Interview required</li>
               </ul>
-              <a href="mailto:mentorship@nathanlevinsonfoundation.com?subject=Mentorship Network Application" className={styles.applyBtn}>
+              <a href="mailto:mentorship@royalyorkpm.com?subject=Mentorship Network Application" className={styles.applyBtn}>
                 Apply Now
               </a>
             </div>
