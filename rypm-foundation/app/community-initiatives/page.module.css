@@ -233,7 +233,8 @@
   font-family: 'Inter', sans-serif;
   max-width: 600px;
   margin: 0 auto 40px;
-  opacity: 0.9;
+  color: rgba(255, 255, 255, 0.95);
+  line-height: 1.7;
 }
 
 .ctaButtons { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }

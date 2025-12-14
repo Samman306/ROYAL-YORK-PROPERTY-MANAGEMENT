@@ -519,7 +519,7 @@
   font-family: 'Inter', sans-serif;
   max-width: 550px;
   margin: 0 auto 36px;
-  opacity: 0.9;
+  color: rgba(255, 255, 255, 0.95);
   font-size: 1.125rem;
   line-height: 1.7;
 }
